@@ -29,4 +29,4 @@ It will do much less job than mode 1 and get a good performance.
 
 Similar to mode 2, but will do an extra check when you are editing, and disable quickfix scrolling when auto complete popup window is visible.
 
-Sometimes, in some vim version, auto-complete popup window will flicker while populating/scrolling the quickfix window. Maybe we should fire a bug to vim ?
+Sometimes, in some vim version, auto-complete popup window will flicker while populating/scrolling the quickfix window. Maybe we would fire a bug to vim ?
