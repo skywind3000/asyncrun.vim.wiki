@@ -22,7 +22,7 @@ It is a compromise to both performance and functionality. if you want to read so
 
 ## g:asyncrun_last = 3
 
-- if current window isn't a quickfix window, quickfix window will scroll if `pumvisible()` returns zero.
+- if current window isn't a quickfix window, quickfix window will scroll if `pumvisible()` returns 0.
 - if current window is quickfix window, it will scroll only if the cursor is on the last line.
 
 Something like mode 2, but will do an extra check when you are editing, and disable quickfix scrolling when auto complete popup window is visible.
