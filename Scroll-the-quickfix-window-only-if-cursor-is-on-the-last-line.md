@@ -1,10 +1,10 @@
-if you set `g:asyncrun_last` to non-zero (it is zero by default):
+## g:asyncrun_last = 0 (default)
 
-```VimL
-let g:asyncrun_last = 1
-```
+Quickfix window will always scroll if you start a command by `:AsyncRun` (not `:AsyncRun!`)
 
-Quickfix window will scroll only if the cursor is on the last line, just like output panel in vs.
+## g:asyncrun_last = 1
+
+Quickfix window will scroll only if the cursor is on the last line, just like output panel in visual studio.
 
 But there are some downsides:
 
@@ -13,3 +13,16 @@ But there are some downsides:
 
 Due to these matters, `g:asyncrun_last` has been set to zero by default, you can turn it on manually.
 Hope Bram will support it native some day, and it will be unnecessary to simulated in vimscript any more.
+
+## g:asyncrun_last = 2
+
+Quickfix window will always scroll, unless current window is a quickfix window and the cursor isn't on the last line.
+
+It is a compromise to both performance and functionality. if you want to read something while background command is still running, you can move to the quickfix window and move the cursor away from the last line.
+
+## g:asyncrun_last = 3
+
+- if current window isn't a quickfix window, quickfix window will always scroll if `pumvisible()` returns zero.
+- if current window is quickfix window, it will scroll only if the cursor is on the last line.
+
+Something like mode 2, but will do an extra check when you are editing, and disable quickfix scrolling when auto complete popup window is visible.
