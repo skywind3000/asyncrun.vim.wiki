@@ -13,5 +13,4 @@ But there are some downsides:
 
 due to these matters, `g:asyncrun_last` has been set to zero by default, you can turn it on manually.
 
-hope some day, Bram will support it native, just like `:cbottom`.
 
