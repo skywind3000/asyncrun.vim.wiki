@@ -27,4 +27,4 @@ It will do much less job than mode 1 and get a good performance.
 - if current window isn't a quickfix window, quickfix window will scroll if `pumvisible()` returns 0.
 - if current window is quickfix window, it will scroll only if the cursor is on the last line.
 
-Something like mode 2, but will do an extra check when you are editing, and disable quickfix scrolling when auto complete popup window is visible.
+Similar to mode 2, but will do an extra check when you are editing, and disable quickfix scrolling when auto complete popup window is visible.
