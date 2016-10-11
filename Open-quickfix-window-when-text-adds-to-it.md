@@ -6,5 +6,5 @@ augroup vimrc
 augroup END
 ```
 
-And the quickfix window will be open when something adds to it.
+And the quickfix window will open when something adds to it.
 
