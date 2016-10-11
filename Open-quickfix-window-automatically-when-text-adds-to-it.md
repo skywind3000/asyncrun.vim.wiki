@@ -1,9 +1,10 @@
 Add these few lines to your `.vimrc`:
 
 ```VimL
-" open the quickfix window whenever something adds to it
 augroup vimrc
     autocmd QuickFixCmdPost * botright copen 8
 augroup END
 ```
+
+And the quickfix window will be open when something adds to it.
 
