@@ -1,3 +1,4 @@
+Add these few lines to your `.vimrc`:
 
 ```VimL
 " open the quickfix window whenever something adds to it
