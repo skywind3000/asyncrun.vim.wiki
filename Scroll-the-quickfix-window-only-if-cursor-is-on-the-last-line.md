@@ -20,7 +20,7 @@ Quickfix window will always scroll, unless current window is a quickfix window a
 
 It is a compromise to both performance and functionality. if you want to read something while background command is still running, you can move to the quickfix window and move the cursor away from the last line.
 
-It will do much less jobs than mode 1.
+It will do much less job than mode 1 and get a good performance.
 
 ## g:asyncrun_last = 3
 
