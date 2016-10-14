@@ -1,5 +1,5 @@
-AsyncRun will ring the bell to notify you job finished if you set asyncrun_bell to non-zero.
-or instead of the bell, we can use `afplay` to play a wav file:
+AsyncRun will ring the bell to notify you job finished if you set `g:asyncrun_bell` to non-zero.
+or, we can use `afplay` to play a wav file:
 
 ```VimL
 let g:asyncrun_exit = "silent call system('afplay ~/.vim/notify.wav &')"
