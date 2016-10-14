@@ -26,5 +26,5 @@ Updating tags is very slow for large projects. Previously, there is nothing you 
 :AsyncRun ctags -R -f $(VIM_FILEDIR)/ctags.out --fields=+iaS %:p:h
 ```
 
-(NOTE: The two commands will be expanded as the same thing)
+(NOTE: The last two commands will be expanded as the same thing)
 
