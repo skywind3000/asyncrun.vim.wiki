@@ -4,7 +4,7 @@ simply add a few lines in your .vimrc to get cooperate with [vim-fugitive](https
 command! -bang -nargs=* -complete=file Make AsyncRun -program=make <args>
 ```
 
-Now 1Gpush` and `Gfetch` in vim-fugitive can be started with asyncrun. Because vim-fugitive is designed to 
+Now `Gpush` and `Gfetch` in vim-fugitive can be started with asyncrun. Because vim-fugitive is designed to 
 compatible with the plugins who offered a ':Make' (like vim-dispatch and vim-build-tools-wrapper) in vim:
 
 ```VimL
