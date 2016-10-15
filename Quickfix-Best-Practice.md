@@ -1,3 +1,5 @@
+## Toggle Quickfix window in right way
+
 AsyncRun uses quickfix window to show job outputs, in order to see the outputs in realtime, you need open quickfix window at first by using `:copen` (see :help copen).
 
 A better way is to use `:botright copen` when you have multiple vertical splitted windows.
@@ -24,3 +26,16 @@ This function will:
 * Avoid automatic scroll in previous window when open a new quickfix window
 
 Now you can have your F9 to toggle quickfix window open or close rapidly.
+
+## Open quickfix window when text adds to it
+
+Add these few lines to your `.vimrc`:
+
+```VimL
+augroup vimrc
+    autocmd QuickFixCmdPost * botright copen 8
+augroup END
+```
+
+And the quickfix window will open when something adds to it.
+
