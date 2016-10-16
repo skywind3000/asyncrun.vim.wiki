@@ -1,7 +1,7 @@
 simply add a few lines in your .vimrc to get cooperate with [vim-fugitive](https://github.com/tpope/vim-fugitive):
 
 ```VimL
-command! -bang -nargs=* -complete=file Make AsyncRun -program=make <args>
+command! -bang -nargs=* -complete=file Make AsyncRun -program=make @ <args>
 ```
 
 Now `Gpush` and `Gfetch` in vim-fugitive can be started with asyncrun. Because vim-fugitive is designed to 
