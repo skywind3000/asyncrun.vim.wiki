@@ -10,7 +10,7 @@ This option will allow asyncrun reading the content of `&makeprg` and composite 
 :AsyncRun -program=make @ CFLAGS=-O2
 ```
 
-The code above behaves exactly the same thing as ':make CFLAGS=-O2' but it will run in background now.
+The following '@' sign act like a separator to indicate following string is the make parameter. The code above behaves exactly the same thing as ':make CFLAGS=-O2' but it will run in background now.
 
 ```VimL
 command! -bang -nargs=* -complete=file Make AsyncRun -program=make @ <args>
