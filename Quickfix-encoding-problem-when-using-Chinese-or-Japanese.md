@@ -4,3 +4,4 @@ If vim's 'encoding' is different with OS's encoding, output in quickfix window w
 set g:asyncrun_encs = 'gbk'
 ```
 
+Then everything works fine.
