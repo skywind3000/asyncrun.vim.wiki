@@ -22,7 +22,7 @@ compatible with the plugins who offered a ':Make' (like vim-dispatch and vim-bui
 It is unwise to add a ':Make' command directly in asyncrun.vim, which may lead to conflict with other plugins.
 After adding these lines, `Gpush` and `Gfetch` in vim-fugitive now can behave like a common asyncrun command:
 
-![](https://raw.githubusercontent.com/skywind3000/asyncrun.vim/master/cooperate_with_fugitive.gif)
+![](https://raw.githubusercontent.com/skywind3000/asyncrun.vim/master/doc/cooperate_with_fugitive.gif)
 
 One more thing, don't forget to disable plugins like vim-dispatch and vim-build-tools-wrapper, which will override your `:Make` definition in your .vimrc to get it work.
 
