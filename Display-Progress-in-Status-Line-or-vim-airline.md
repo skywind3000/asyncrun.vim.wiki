@@ -13,4 +13,10 @@ Global variable `g:asyncrun_status` indicates the these three states:
 - success: set when exit normally which exit code is 0
 - failure: set when exit abnormally which exit code is not 0
 
-Then building progress can be watched right on quickfix windows' statusline in realtime.
+You can use `vim-airline` to indicate command status too: 
+
+Add these lines to your .vimrc:
+
+```VimL
+let g:airline_section_error = airline#section#create_right(['%{g:asyncrun_status}'])
+```
