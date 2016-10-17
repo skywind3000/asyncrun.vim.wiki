@@ -20,3 +20,6 @@ Add these lines to your .vimrc:
 ```VimL
 let g:airline_section_error = airline#section#create_right(['%{g:asyncrun_status}'])
 ```
+
+Then, `vim-airline` cooperates with AsyncRun now.
+
