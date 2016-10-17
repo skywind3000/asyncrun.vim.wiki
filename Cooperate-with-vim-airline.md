@@ -1,4 +1,4 @@
-Using `vim-airline` to indicate command status(`running`, `success` or `failure`) in `asyncrun`: 
+Using `vim-airline` to indicate command status(`running`, `success` or `failure`) of asyncrun: 
 
 Add these lines to your .vimrc:
 
