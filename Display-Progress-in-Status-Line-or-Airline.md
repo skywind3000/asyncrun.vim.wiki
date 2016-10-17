@@ -21,7 +21,7 @@ Add these lines to your .vimrc:
 let g:airline_section_error = airline#section#create_right(['%{g:asyncrun_status}'])
 ```
 
-Now, we have our `vim-airline` cooperating with AsyncRun, 
+Now, we have `vim-airline` cooperating with AsyncRun, 
 you can adjust the position where g:asyncrun_status located by reading the help of airline.
 
 
