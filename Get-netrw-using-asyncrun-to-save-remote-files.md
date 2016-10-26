@@ -1,4 +1,4 @@
-**Important**: this is an experimental trick:
+**Important**: this is an experimental trick by @kiryph:
 
 
 Following diff to `$VIMRUNTIME/autoload/netrw.vim` (version 156) saves asynchronously with `AsyncRun` when you put into your vimrc `let g:netrw_write_AsyncRun = 1`:
