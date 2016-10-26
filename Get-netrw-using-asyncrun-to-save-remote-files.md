@@ -57,6 +57,6 @@ index 76485c2..183fc96 100644
 
 It was discussed [here](https://github.com/skywind3000/asyncrun.vim/issues/13)
 
-and take your own risk.
+read before using and take your own risk.
 
 
