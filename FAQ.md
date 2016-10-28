@@ -28,7 +28,7 @@ Macros wrapped by `$(...)` are expanded by asyncrun with a string replacing.
 
 ### Since when we have the $(...) macros, why there are still some '%...' macros ?
 
-Any string starting with a '%', '<' or '#' in vim's command line will be expanded and escaped by vim (see: ':help filename-modifiers'). Only "$(...)" are handled by asyncrun.
+Any string starting with a '%', '<' or '#' in vim's command line will be expanded and escaped by vim (see: ":help filename-modifiers"). Only "$(...)" are handled by asyncrun.
 
 `$(VIM_FILEPATH)` is more accurate than `%:p` on both windows and unix when there are spaces in the filename. 
 
