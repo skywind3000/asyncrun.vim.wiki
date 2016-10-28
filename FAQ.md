@@ -30,7 +30,7 @@ Macros wrapped by `$(...)` are expanded by asyncrun with a string replacing.
 
 Any string starting with a '%', '<' or '#' in vim's command line will be expanded and escaped by vim (see: ':help filename-modifiers'). Only "$(...)" are handled by asyncrun.
 
-"$(VIM_FILEPATH)" is more accurate than "%:p" on both windows and unix when there are spaces in the filename. 
+`$(VIM_FILEPATH)` is more accurate than `%:p` on both windows and unix when there are spaces in the filename. 
 
 But most of time, there is no space in a filename and a lot of people don't use windows in their everyday work.
 
