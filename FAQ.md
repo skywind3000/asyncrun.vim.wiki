@@ -35,3 +35,9 @@ Any string starting with a '%', '<' or '#' in vim's command line will be expande
 But most of time, there is no space in a filename and a lot of people don't use windows in their everyday work.
 
 In this circumstance, you can use "%..." for short.
+
+### Output in quickfix is not matched by the local value of "errorformat" but the global value of it ?
+
+Because asyncrun uses caddexpr to populate the quickfix list. And caddexpr only works with global value of the errorformat. There is an option named "g:asyncrun_local" which can be set to non-zero to get asyncrun to temporarily modify "&g:errorformat" to "&l:errorformat".
+
+Consider to the performance problems (especially for some crazy stl error outputs), "g:asyncrun_local" is set to zero by default. You can turn it on if you are using local errorformat. See [issue 16](https://github.com/skywind3000/asyncrun.vim/issues/16).
