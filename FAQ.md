@@ -24,3 +24,14 @@ Here is another accurate form on both windows and unix:
 :AsyncRun gcc "$(VIM_FILEPATH)" -o "$(VIM_FILEDIR)/$(VIM_FILENAME)"
 ```
 
+Macros wrapped by `$(...)` are expanded by asyncrun with a string replacing.
+
+### Since when have the $(...) macros, why there are still some '%...' macros ?
+
+Any string starting with a '%', '<' or '#' in vim's command line will be expanded and escaped by vim (see: `':help filename-modifiers'`). Only `$(...)` are handled by asyncrun.
+
+"$(VIM_FILEPATH)" is more accurate than "%:p" on both windows and unix when there are spaces in the filename. 
+
+But most of time, there is no space in a filename and a lot of people don't use windows in their everyday work.
+
+In this circumstance, you can use "%..." for short.
