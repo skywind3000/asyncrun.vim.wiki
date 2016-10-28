@@ -21,6 +21,6 @@ The '%' is expanded and escaped by vim itself on the command line, and if the bu
 Here is another accurate form on both windows and unix:
 
 ```VimL
-AsyncRun gcc "$(VIM_FILEPATH)" -o "$(VIM_FILEDIR)/$(VIM_FILENAME)"
+:AsyncRun gcc "$(VIM_FILEPATH)" -o "$(VIM_FILEDIR)/$(VIM_FILENAME)"
 ```
 
