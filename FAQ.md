@@ -13,3 +13,14 @@ setup local callback on each command:
 ```VimL
 :AsyncRun -post=silent\ doautocmd\ QuickFixCmdPost\ make @ make
 ```
+
+### Macro '%' is expanded incorrectly on windows if the filename contains spaces ?
+
+The '%' is expanded and escaped by vim itself on the command line, and if the buffer named 'hello world', `%` will be escaped as 'hello\ world' by vim. It is okay on unix systems, but on windows, `cmd.exe` assumes it as a path seperator.
+
+Here is another accurate form on both windows and unix:
+
+```VimL
+AsyncRun gcc "$(VIM_FILEPATH)" -o "$(VIM_FILEDIR)/$(VIM_FILENAME)"
+```
+
