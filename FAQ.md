@@ -16,7 +16,7 @@ setup local callback on each command:
 
 ### Macro '%' is expanded incorrectly on windows if the filename contains spaces ?
 
-The '%' is expanded and escaped by vim itself on the command line, and if the buffer named 'hello world', `%` will be escaped as 'hello\ world' by vim. The backslash is okay on all the unix systems, but on windows, `cmd.exe` assumes it as a path seperator.
+The '%' is expanded and escaped by vim itself on the command line, and if the buffer named 'hello world', `%` will be escaped as 'hello\ world' by vim. The backslash here is the escaping character, and is okay on all the unix systems, but unfortunately, on windows `cmd.exe` assumes it as a path seperator.
 
 Here is another accurate form on both windows and unix:
 
