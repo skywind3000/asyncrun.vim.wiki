@@ -8,4 +8,4 @@ see [here](https://github.com/skywind3000/asyncrun.vim/wiki/FAQ)
 
 see [here](https://github.com/skywind3000/asyncrun.vim/wiki/Cooperate-with-vim-fugitive)
 
-(this page is editing in progress ...)
+(this page is still editing in progress ...)
