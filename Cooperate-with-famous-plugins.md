@@ -33,6 +33,7 @@ Because many people may set a quickfixpost command to translate encoding in quic
 
 This piece of code is from `:h QuickFixCmdPost-example`, many non-english-speaking people use it. `setqflist` will cause the cursor of quickfix window rewind to the first line, it's innocuity in the old days, but very ugly with async jobs.
 
+So, there is an option named 'g:asyncrun_auto' here to get errormaker to work.
 
 # fugitive
 
