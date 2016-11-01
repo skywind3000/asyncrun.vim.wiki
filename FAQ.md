@@ -14,6 +14,8 @@ setup local callback on each command:
 :AsyncRun -post=silent\ doautocmd\ QuickFixCmdPost\ make @ make
 ```
 
+After that, asyncrun can cooperate with [errormaker](https://github.com/vim-scripts/errormarker.vim) now.
+
 ### Macro '%' is expanded incorrectly on windows if the filename contains spaces ?
 
 The '%' is expanded and escaped by vim itself on the command line, and if the buffer is named `'hello world'`, `%` will be escaped as `'hello\ world'` by vim. The backslash here is the escaping character, and is okay on all the unix systems, but unfortunately, on windows `cmd.exe` assumes it as a path seperator.
