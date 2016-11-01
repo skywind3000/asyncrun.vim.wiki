@@ -15,7 +15,7 @@ This will execute an "doautocmd QuickFixCmdPost make" after background job finis
 
 Now when any AsyncRun command completes, `errormaker` will show the markers and ballons on the errors and warnings of source file. It's pretty cool. 
 
-see [here](https://github.com/skywind3000/asyncrun.vim/wiki/FAQ)
+Here you may ask, "it is a very useful autocmd why doesn't asyncrun trigger it by default ?"
 
 # fugitive
 
