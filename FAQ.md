@@ -14,7 +14,7 @@ setup local callback on each command:
 :AsyncRun -post=silent\ doautocmd\ QuickFixCmdPost\ make @ make
 ```
 
-there is a new option in the latest asyncrun (1.3.5) to enable asyncrun trigger QuickFixCmdPre/QuickFixCmdPost
+There is a new option in the latest asyncrun (1.3.5) to enable asyncrun trigger QuickFixCmdPre/QuickFixCmdPost
 
 ```VimL
 :let g:asyncrun_auto = "make"
