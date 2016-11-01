@@ -16,7 +16,23 @@ This will execute an "doautocmd QuickFixCmdPost make" after background job finis
 Now when any AsyncRun command completes, `errormaker` will show the markers and ballons on the errors and warnings of source file. It's pretty cool. 
 
 Here you may ask, "it is a very useful autocmd why doesn't asyncrun trigger it by default ?"
-The reason is [here](https://github.com/skywind3000/asyncrun.vim/issues/18) if you are interested.
+
+Because many people may set a quickfixpost command to translate encoding in quickfix window like below, which will make a strange experience with asyncrun:
+
+```VimL
+	function QfMakeConv()
+	   let qflist = getqflist()
+	   for i in qflist
+	      let i.text = iconv(i.text, "cp936", "utf-8")
+	   endfor
+	   call setqflist(qflist)
+	endfunction
+
+	au QuickfixCmdPost make call QfMakeConv()
+```
+
+This piece of code is from `:h QuickFixCmdPost-example`, many non-english-speaking people use it. `setqflist` will cause the cursor of quickfix window rewind to the first line, it's innocuity in the old days, but very ugly with async jobs.
+
 
 # fugitive
 
