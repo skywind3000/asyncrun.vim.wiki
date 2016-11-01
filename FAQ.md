@@ -1,6 +1,6 @@
 ### Can `asyncrun.vim` trigger an autocommand `QuickFixCmdPost` to get some plugin (like [errormaker](https://github.com/vim-scripts/errormarker.vim)) processing the content in quickfix ?
 
-Sure you can use either `g:asyncrun_exit` or `-post` in your case without modifing any code in asyncrun.vim.
+Sure you can use either `g:asyncrun_exit` or `-post` or `g:asyncrun_auto` in your case without modifing any code in asyncrun.vim.
 
 setup global callback on job finished:
 
@@ -12,6 +12,12 @@ setup local callback on each command:
 
 ```VimL
 :AsyncRun -post=silent\ doautocmd\ QuickFixCmdPost\ make @ make
+```
+
+there is a new option in the latest asyncrun (1.3.5) to enable asyncrun trigger QuickFixCmdPre/QuickFixCmdPost
+
+```VimL
+:let g:asyncrun_auto = "make"
 ```
 
 After that, asyncrun can cooperate with [errormaker](https://github.com/vim-scripts/errormarker.vim) now.
