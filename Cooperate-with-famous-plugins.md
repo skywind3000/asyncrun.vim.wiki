@@ -45,4 +45,4 @@ So, both "g:asyncrun_auto" and "-auto=?" can get errormaker to work.
 
 see [here](https://github.com/skywind3000/asyncrun.vim/wiki/Cooperate-with-vim-fugitive)
 
-(this page is still editing in progress ...)
+(this page is still been editing in progress ...)
