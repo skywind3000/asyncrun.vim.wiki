@@ -33,7 +33,7 @@ Because many people may set a quickfixpost command to translate encoding in quic
 
 This piece of code is from `:h QuickFixCmdPost-example`, many non-english-speaking people use it. `setqflist` will cause the cursor of quickfix window rewind to the first line, it's innocuity in the old days, but very ugly with async jobs.
 
-There is an local autocmd option `-auto=?` here if you want to trigger the autocmd just for current command:
+There is a local autocmd option `-auto=?` if you want to trigger the autocmd just for current command:
 
 ```VimL
 :AsyncRun -auto=make gcc %
