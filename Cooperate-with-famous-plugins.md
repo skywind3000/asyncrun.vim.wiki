@@ -39,7 +39,7 @@ There is an local autocmd option `-auto=?` here if you want to trigger the autoc
 :AsyncRun -auto=make gcc %
 ```
 
-So, both 'g:asyncrun_auto' and '-auto=?' can errormaker to work.
+So, both "g:asyncrun_auto" and "-auto=?" can get errormaker to work.
 
 # fugitive
 
