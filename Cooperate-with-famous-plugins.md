@@ -17,7 +17,7 @@ Now when any AsyncRun command completes, `errormaker` will show the markers and 
 
 Here you may ask, "it is a very useful autocmd why doesn't asyncrun trigger it by default ?"
 
-Because many people may set a quickfixpost command to translate encoding in quickfix window like below, which will make a strange experience with asyncrun:
+Because many people may set a quickfixpost command to translate encoding in quickfix window like below, which will cause a strange experience with asyncrun:
 
 ```VimL
 	function QfMakeConv()
