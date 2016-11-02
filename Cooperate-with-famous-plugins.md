@@ -9,7 +9,7 @@ And we can trigger that autocmd by setting "g:asyncrun_auto" to "make":
 let g:asyncrun_auto = "make"
 ```
 
-This will execute an "doautocmd QuickFixCmdPost make" after background job finished and get `errormaker` to read ahd process the content of quickfix window:
+This will execute an "doautocmd QuickFixCmdPre make" before executing and "doautocmd QuickFixCmdPost make" after job finished and get `errormaker` to read ahd process the content of quickfix window:
 
 ![](https://raw.githubusercontent.com/skywind3000/asyncrun.vim/master/doc/errormarker.jpg)
 
