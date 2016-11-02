@@ -31,7 +31,7 @@ Because many people may set a quickfixpost command to translate encoding in quic
 	au QuickfixCmdPost make call QfMakeConv()
 ```
 
-This piece of code is from `:h QuickFixCmdPost-example`, many non-english-speaking people use it. `setqflist` will cause the cursor of quickfix window rewind to the first line, it's innocuity in the old days, but very ugly with async jobs.
+This piece of code is from `:h QuickFixCmdPost-example`, many non-english-speaking people use it. `setqflist` will make the cursor of quickfix window rewind to the first line, it's innocuity in the old days, but very ugly with async jobs.
 
 There is also a local autocmd option `-auto=?` if you want to trigger the autocmd just for the current command:
 
