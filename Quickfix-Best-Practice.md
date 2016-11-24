@@ -54,11 +54,19 @@ close quickfix window
 :call asyncrun#quickfix_toggle(8, 0)
 ```
 
-automate opening quickfix window
+automate opening quickfix window when text adds to it
 
 ```VimL
 augroup vimrc
     autocmd QuickFixCmdPost * call asyncrun#quickfix_toggle(8, 1)
+augroup END
+```
+
+automate opening quickfix window only when AsyncRun starts
+
+```VimL
+augroup vimrc
+    autocmd User AsyncRunStart call asyncrun#quickfix_toggle(8, 1)
 augroup END
 ```
 
