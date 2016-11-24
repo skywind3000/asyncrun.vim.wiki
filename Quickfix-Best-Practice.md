@@ -4,7 +4,7 @@ Add these few lines to your `.vimrc`:
 
 ```VimL
 augroup vimrc
-    autocmd QuickFixCmdPost * botright copen 8
+    autocmd User AsyncRunStart botright copen 8
 augroup END
 ```
 
@@ -40,4 +40,25 @@ This function will:
 
 Now you can have your F9 to toggle quickfix window open or close rapidly.
 
+more usage:
+
+open quickfix window:
+
+```VimL
+:call asyncrun#quickfix_toggle(8, 1)
+```
+
+close quickfix window
+
+```VimL
+:call asyncrun#quickfix_toggle(8, 0)
+```
+
+automate opening quickfix window
+
+```VimL
+augroup vimrc
+    autocmd User AsyncRunStart call asyncrun#quickfix_toggle(8, 1)<cr>
+augroup END
+```
 
