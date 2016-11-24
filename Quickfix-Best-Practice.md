@@ -4,7 +4,7 @@ Add these few lines to your `.vimrc`:
 
 ```VimL
 augroup vimrc
-    autocmd User AsyncRunStart botright copen 8
+    autocmd User AsyncRunStart call asyncrun#quickfix_toggle(8, 1)
 augroup END
 ```
 
@@ -58,7 +58,7 @@ automate opening quickfix window
 
 ```VimL
 augroup vimrc
-    autocmd User AsyncRunStart call asyncrun#quickfix_toggle(8, 1)<cr>
+    autocmd User AsyncRunStart call asyncrun#quickfix_toggle(8, 1)
 augroup END
 ```
 
