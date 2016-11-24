@@ -52,7 +52,7 @@ Consider to the performance problems (especially for some crazy stl error output
 
 ### Automate opening quickfix window
 
-Use autocmd `AsyncRunStart` with `asyncrun#quickfix_toggle` in your vimrc
+Use autocmd `AsyncRunStart` with `asyncrun#quickfix_toggle` in your vimrc:
 
 ```VimL
 augroup MyGroup
