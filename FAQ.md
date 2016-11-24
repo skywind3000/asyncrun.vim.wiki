@@ -49,3 +49,13 @@ In this circumstance, you can use "%..." for short.
 Because asyncrun uses caddexpr to populate the quickfix list. And caddexpr only works with global value of the errorformat. There is an option named `g:asyncrun_local` which can be set to non-zero to get asyncrun to temporarily modify `&g:errorformat` to `&l:errorformat`.
 
 Consider to the performance problems (especially for some crazy stl error outputs), `g:asyncrun_local` is set to zero by default. You can turn it on if you are using local errorformat. See [issue 16](https://github.com/skywind3000/asyncrun.vim/issues/16).
+
+### Automate opening quickfix window
+
+```VimL
+augroup MyGroup
+    autocmd User AsyncRunStart call asyncrun#quickfix_toggle(8, 1)<cr>
+augroup END
+```
+
+see [best practice of quickfix](https://github.com/skywind3000/asyncrun.vim/wiki/Quickfix-Best-Practice)
