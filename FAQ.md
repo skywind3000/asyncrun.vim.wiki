@@ -56,7 +56,7 @@ Use autocmd `AsyncRunStart` with `asyncrun#quickfix_toggle` in your vimrc:
 
 ```VimL
 augroup MyGroup
-    autocmd User AsyncRunStart call asyncrun#quickfix_toggle(8, 1)<cr>
+    autocmd User AsyncRunStart call asyncrun#quickfix_toggle(8, 1)
 augroup END
 ```
 
