@@ -54,7 +54,7 @@ close quickfix window
 :call asyncrun#quickfix_toggle(8, 0)
 ```
 
-automate opening quickfix window when text adds to it
+automate opening quickfix window when text adds to it  (will be triggered by other quickfix commands too)
 
 ```VimL
 augroup vimrc
