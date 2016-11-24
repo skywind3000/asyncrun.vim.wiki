@@ -58,7 +58,7 @@ automate opening quickfix window
 
 ```VimL
 augroup vimrc
-    autocmd User AsyncRunStart call asyncrun#quickfix_toggle(8, 1)
+    autocmd QuickFixCmdPost * call asyncrun#quickfix_toggle(8, 1)
 augroup END
 ```
 
