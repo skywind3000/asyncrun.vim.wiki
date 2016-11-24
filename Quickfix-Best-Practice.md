@@ -62,7 +62,7 @@ augroup vimrc
 augroup END
 ```
 
-automate opening quickfix window only when AsyncRun starts
+automate opening quickfix window when AsyncRun starts (won't be triggered by other quickfix commands)
 
 ```VimL
 augroup vimrc
