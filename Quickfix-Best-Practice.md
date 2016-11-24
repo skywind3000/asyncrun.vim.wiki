@@ -4,7 +4,7 @@ Add these few lines to your `.vimrc`:
 
 ```VimL
 augroup vimrc
-    autocmd User AsyncRunStart call asyncrun#quickfix_toggle(8, 1)
+    autocmd QuickFixCmdPost * botright copen 8
 augroup END
 ```
 
