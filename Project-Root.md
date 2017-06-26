@@ -26,6 +26,18 @@ If none of the parent directories contains these **root markers**, the directory
 
 When you are using `-cwd=<root>`, remember to use `$(VIM_XXX)` macros instead of `%` macros because `%` macros will be expanded by vim itself **before** changing directory while `$(VIM_XXX)` will be expanded **after** changing directory.
 
+Wrong usage:
+
+```VimL
+:AsyncRun -cwd=<root> gcc % -o %<
+```
+
+Right usage:
+
+```VimL
+:AsyncRun -cwd=<root> gcc $(VIM_RELDIR)/$(VIM_FILENAME) -o $(VIM_RELDIR)/$(VIM_FILENOEXT)
+```
+
 These macros can also be used in the command line:
 
 ```VimL
