@@ -43,4 +43,10 @@ These macros can also be used in the command line:
 :AsyncRun svn up $(VIM_ROOT)
 ```
 
+Manually indicate the project root for a given file:
+
+```VimL
+:let b:asyncrun_root = "/xxxx/path-to-the-project-root"
+```
+
 
