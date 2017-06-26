@@ -1,4 +1,6 @@
-The feature (new in version 1.3.12) is very useful when you've something to do with the whole project. Macro `<root>` or `$(VIM_ROOT)` (from version `1.3.12`) will be expanded as the **Project Root Directory** of the current file in the command line or in the `-cwd` option:
+Vim is lack of project management, and files usually belong to projects. You can't do anything to the project if you don't have any information about where the project root directory is. Inspired by CtrlP, this feature (new in version 1.3.12) is very useful when you've something to do with the whole project. 
+
+Macro `<root>` or `$(VIM_ROOT)` (from version `1.3.12`) will be expanded as the **Project Root Directory** of the current file in the command line or in the `-cwd` option:
 
 ```VimL
 :AsyncRun make
