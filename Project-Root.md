@@ -57,7 +57,7 @@ Use buffer variables to indicate the project root manually for a given file:
 :let b:asyncrun_root = "/xxxx/path-to-the-project-root"
 ```
 
-## Find current project root outside asyncrun
+## Find project root outside asyncrun
 
 This will print the project root of current file:
 
