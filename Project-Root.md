@@ -26,13 +26,13 @@ If none of the parent directories contains these **root markers**, the directory
 
 When you are using `-cwd=<root>`, remember to use `$(VIM_XXX)` macros instead of `%` macros because `%` macros will be expanded by vim itself **before** changing directory while `$(VIM_XXX)` will be expanded **after** changing directory.
 
-Wrong usage:
+#### Incorrect:
 
 ```VimL
 :AsyncRun -cwd=<root> gcc % -o %<
 ```
 
-Right usage:
+#### Correct:
 
 ```VimL
 :AsyncRun -cwd=<root> gcc $(VIM_RELDIR)/$(VIM_FILENAME) -o $(VIM_RELDIR)/$(VIM_FILENOEXT)
@@ -45,10 +45,18 @@ These macros can also be used in the command line:
 :AsyncRun svn up $(VIM_ROOT)
 ```
 
-Use buffer variables to indicate the project root manually for a given file:
+#### Use buffer variables to indicate the project root manually for a given file:
 
 ```VimL
 :let b:asyncrun_root = "/xxxx/path-to-the-project-root"
+```
+
+#### Find current project root by `asyncrun#get_root()`
+
+This will print the project root of current file:
+
+```VimL
+:echo asyncrun#get_root('%')
 ```
 
 
