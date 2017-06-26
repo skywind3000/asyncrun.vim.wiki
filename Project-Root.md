@@ -22,7 +22,7 @@ The **Project Root** is the nearest ancestor directory of the current file which
 
 If none of the parent directories contains these **root markers**, the directory of the current file is used as the project root. 
 
-### Config
+## Config Root Markers
 
 The default root markers can also be changed by option `g:asyncrun_rootmarkers`:
 
@@ -49,7 +49,7 @@ These macros can also be used in the command line:
 :AsyncRun svn up $(VIM_ROOT)
 ```
 
-### Manually set the project root
+## Manually set the project root
 
 Use buffer variables to indicate the project root manually for a given file:
 
@@ -57,7 +57,7 @@ Use buffer variables to indicate the project root manually for a given file:
 :let b:asyncrun_root = "/xxxx/path-to-the-project-root"
 ```
 
-### Find current project root outside asyncrun
+## Find current project root outside asyncrun
 
 This will print the project root of current file:
 
