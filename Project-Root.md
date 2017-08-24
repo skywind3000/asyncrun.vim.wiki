@@ -24,9 +24,9 @@ If none of the parent directories contains these **root markers**, the directory
 
 ## Config Root Markers
 
-The default root markers can also be changed by option `g:asyncrun_rootmarkers`:
+The default root markers can also be changed by option `g:asyncrun_rootmarks`:
 
-	:let g:asyncrun_rootmarkers = ['.svn', '.git', '.root', '.bzr', '_darcs', 'build.xml'] 
+	:let g:asyncrun_rootmarks = ['.svn', '.git', '.root', '.bzr', '_darcs', 'build.xml'] 
 
 When you are using `-cwd=<root>`, remember to use `$(VIM_XXX)` macros instead of `%` macros because `%` macros will be expanded by vim itself **before** changing directory while `$(VIM_XXX)` will be expanded **after** changing directory.
 
