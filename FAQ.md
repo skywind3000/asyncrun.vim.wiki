@@ -60,11 +60,13 @@ augroup MyGroup
 augroup END
 ```
 
+see [best practice of quickfix](https://github.com/skywind3000/asyncrun.vim/wiki/Quickfix-Best-Practice)
+
 ### Can't capture command's output in quickfix window ?
 
 Has your `errorformat` been modified by some plugins like vim-go or polyglot ?
 These plugins will set `errorformat` to filter out non-error messages in quickfix.
 
-see: https://github.com/skywind3000/asyncrun.vim/issues/30
-
-see [best practice of quickfix](https://github.com/skywind3000/asyncrun.vim/wiki/Quickfix-Best-Practice)
+see: 
+https://github.com/skywind3000/asyncrun.vim/issues/30
+https://github.com/skywind3000/asyncrun.vim/issues/58
