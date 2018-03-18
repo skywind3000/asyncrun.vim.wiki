@@ -18,6 +18,7 @@ You can use `vim-airline` to indicate command status too:
 Add these lines to your .vimrc:
 
 ```VimL
+let g:asyncrun_status = "stopped" 
 let g:airline_section_error = airline#section#create_right(['%{g:asyncrun_status}'])
 ```
 
