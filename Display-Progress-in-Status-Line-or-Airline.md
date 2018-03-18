@@ -1,6 +1,7 @@
 AsyncRun jobs have three states: `running`, `success` and `failure`. You can edit your `.vimrc` to view these states in the quickfix windows' statusline:
 
 ```VimL
+let g:asyncrun_status = "stopped"
 augroup QuickfixStatus
 	au! BufWinEnter quickfix setlocal 
 		\ statusline=%t\ [%{g:asyncrun_status}]\ %{exists('w:quickfix_title')?\ '\ '.w:quickfix_title\ :\ ''}\ %=%-15(%l,%c%V%)\ %P
