@@ -72,3 +72,20 @@ see:
 https://github.com/skywind3000/asyncrun.vim/issues/30
 
 https://github.com/skywind3000/asyncrun.vim/issues/58
+
+### Can't see the realtime output when running a python script
+
+By default, python will buffer everything written to stdout when running as a background process, you can see nothing until program exit or `sys.stdout.flush()` has been called. 
+
+An alternative way is to set the environment variable `PYTHONUNBUFFERED` to disable python's stdout bufferring when running in background. So, if you want to see the python's realtime output without calling `flush()`, you may have `let $PYTHONUNBUFFERED=1` in your `.vimrc`.
+
+### Can't see the realtime output when running a C/C++ program
+
+Same problem like previous one. But there is no environment variable for C/C++ program, you can use this at beginning of your program:
+
+```cpp
+	setvbuf(stdout, NULL, _IONBF, 0);
+```
+
+to disable bufferring, or call `fflush(stdout)` manually after every `printf`.
+
