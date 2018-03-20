@@ -60,6 +60,8 @@ augroup MyGroup
 augroup END
 ```
 
+or just set `g:asyncrun_open` to 8 in your vimrc if your AsyncRun is newer than 1.3.22.
+
 see [best practice of quickfix](https://github.com/skywind3000/asyncrun.vim/wiki/Quickfix-Best-Practice)
 
 ### Can't capture command's output in quickfix window ?
@@ -84,7 +86,7 @@ An alternative way is to set the environment variable `PYTHONUNBUFFERED` to disa
 Same problem like previous one. But there is no environment variable for C/C++ program, you can use this at beginning of your program:
 
 ```cpp
-	setvbuf(stdout, NULL, _IONBF, 0);
+setvbuf(stdout, NULL, _IONBF, 0);
 ```
 
 to disable bufferring, or call `fflush(stdout)` manually after every `printf`.
