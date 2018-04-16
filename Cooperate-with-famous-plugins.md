@@ -76,6 +76,7 @@ One more thing, don't forget to disable plugins like vim-dispatch and vim-build-
 Add these lines to your .vimrc:
 
 ```VimL
+let g:asyncrun_status = ''
 let g:airline_section_error = airline#section#create_right(['%{g:asyncrun_status}'])
 ```
 
