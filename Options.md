@@ -1,14 +1,14 @@
 # Option Summary
 
-- [g:asyncrun_exit](#gasyncrun_exit)
-- [g:asyncrun_mode](#gasyncrun_mode)
-- [g:asyncrun_bell](#gasyncrun_bell)
-- [g:asyncrun_open](#gasyncrun_open)
-- [g:asyncrun_wrapper](#gasyncrun_wrapper)
-- [g:asyncrun_encs](#gasyncrun_encs)
-- [g:asyncrun_trim](#gasyncrun_trim)
-- [g:asyncrun_auto](#gasyncrun_auto)
-- [g:asyncrun_timer](#gasyncrun_timer)
+- [g:asyncrun_exit](#gasyncrun_exit) - script will be executed after finished
+- [g:asyncrun_mode](#gasyncrun_mode) - 0:async(require vim 7.4.1829) 1:sync 2:shell
+- [g:asyncrun_bell](#gasyncrun_bell) - non-zero to ring a bell after finished
+- [g:asyncrun_open](#gasyncrun_open) - above zero to open quickfix window at given height after command starts
+- [g:asyncrun_wrapper](#gasyncrun_wrapper) - enable to setup a command prefix
+- [g:asyncrun_encs](#gasyncrun_encs) - set shell encoding if it's different from &encoding
+- [g:asyncrun_trim](#gasyncrun_trim) - non-zero to trim the empty lines in the quickfix window.
+- [g:asyncrun_auto](#gasyncrun_auto) - event name to trigger QuickFixCmdPre/QuickFixCmdPost
+- [g:asyncrun_timer](#gasyncrun_timer) - how many messages should be inserted into quickfix every 100ms interval
 
 # Option Details
 
