@@ -12,7 +12,7 @@
 
 # Option Details
 
-### g:asyncrun_exit
+## g:asyncrun_exit
 
 define a script which will be executed after finished.
 
@@ -27,14 +27,14 @@ let g:asyncrun_exit = "silent call system('afplay ~/.vim/notify.wav &')"
 
 You can play a sound on Mac OS X when job finished like this.
 
-### g:asyncrun_bell
+## g:asyncrun_bell
 
 - type: `integer`
 - default: `0`
 
 Ring the bell if set it to non-zero.
 
-### g:asyncrun_mode
+## g:asyncrun_mode
 
 This option indicates how to start the job. 
 
@@ -51,7 +51,7 @@ available modes:
 
 Mode 0 will fall-back to 1 if you are using an old vim before version 8 or built without +job or +timers.
 
-### g:asyncrun_encs
+## g:asyncrun_encs
 
 Job stdout/stderr encoding 
 
