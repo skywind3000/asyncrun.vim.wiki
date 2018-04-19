@@ -53,7 +53,9 @@ Mode 0 will fall-back to 1 if you are using an old vim before version 8 or built
 
 ### g:asyncrun_encs
 
+Job stdout/stderr encoding 
+
 - type: `string`
 - default: `''`
 
-see [encoding](https://github.com/skywind3000/asyncrun.vim/wiki/Quickfix-encoding-problem-when-using-Chinese-or-Japanese)
+If your system's default encoding is different from vim's encoding, you can use this to tell vim what encoding are you using in the shell environment. for example, if Chinese / Japanese / Latin characters can't be display correctly in the quickfix window. see [encoding](https://github.com/skywind3000/asyncrun.vim/wiki/Quickfix-encoding-problem-when-using-Chinese-or-Japanese)
