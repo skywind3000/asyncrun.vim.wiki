@@ -106,3 +106,17 @@ If your system's default encoding is different from vim's encoding, you can use 
 - default: `''`
 
 non-zero to trim the empty lines in the quickfix window.
+
+## g:asyncrun_auto
+
+- type: `string`
+- default: `''`
+
+event name to trigger QuickFixCmdPre/QuickFixCmdPost, see [FAQ](https://github.com/skywind3000/asyncrun.vim/wiki/FAQ#can-asyncrunvim-trigger-an-autocommand-quickfixcmdpost-to-get-some-plugin-like-errormaker-processing-the-content-in-quickfix-)
+
+## g:asyncrun_timer
+
+- type: `integer`
+- default: `50`
+
+how many messages should be inserted into quickfix every 100ms interval
