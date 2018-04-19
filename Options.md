@@ -9,6 +9,7 @@
 - [g:asyncrun_trim](#gasyncrun_trim) - non-zero to trim the empty lines in the quickfix window.
 - [g:asyncrun_auto](#gasyncrun_auto) - event name to trigger QuickFixCmdPre/QuickFixCmdPost
 - [g:asyncrun_timer](#gasyncrun_timer) - how many messages should be inserted into quickfix every 100ms interval
+- [g:asyncrun_local](#gasyncrun_local) - enable use local value of `errorformat`
 
 # Option Details
 
@@ -120,3 +121,33 @@ event name to trigger QuickFixCmdPre/QuickFixCmdPost, see [FAQ](https://github.c
 - default: `50`
 
 how many messages should be inserted into quickfix every 100ms interval
+
+## g:asyncrun_local
+
+- type: `integer`
+- default: `0`
+
+Set to 1 to use local `errorformat`, standard output/error of child process will be matched by local `errorformat` if `g:asyncrun_local` is set to 1.
+
+## g:asyncrun_shell
+
+- type: `string`
+- default: `''`
+
+Specify shell executable. by default, AsyncRun will use vim's `shell` option to execute your program, it can be overrided without changing your `&shell` value. Set `g:asyncrun_shell` to non-empty string to specify another shell executable.
+
+## g:asyncrun_shellflag
+
+- type: `string`
+- default: `''`
+
+Specify shell flags. by default, AsyncRun will use vim's `shellcmdflag` option to config shell flags, it can be overrided without changing your `&shellcmdflag`. Set `g:asyncrun_shellflag` to non-empty string to specify another shell command flag.
+
+for example:
+
+```VimL
+let g:asyncrun_shell = '/usr/bin/zsh'
+let g:asyncrun_shellflag = '-c'
+```
+
+This will use zsh to execute AsyncRun command without modifying vim's `shell` and `shellcmdflag`
