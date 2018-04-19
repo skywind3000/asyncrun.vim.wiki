@@ -12,7 +12,9 @@
 
 ## Option Details
 
-### g:asyncrun_exit - define a script which will be executed after finished.
+### g:asyncrun_exit
+
+define a script which will be executed after finished.
 
 - type: `string`
 - default: `''`
@@ -25,7 +27,9 @@ let g:asyncrun_exit = "silent call system('afplay ~/.vim/notify.wav &')"
 
 You can play a sound on Mac OS X when job finished like this.
 
-### g:asyncrun_mode - running mode
+### g:asyncrun_mode
+
+This option indicate how to start the job. 
 
 - type: `integer`
 - default: `0`
