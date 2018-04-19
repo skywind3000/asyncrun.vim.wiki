@@ -1,6 +1,6 @@
 ## Option Summary
 
-- [g:asyncrun_exit](gasyncrun_exit) - script will be executed after finished
+- [g:asyncrun_exit](#gasyncrun_exit) - script will be executed after finished
 - g:asyncrun_bell - non-zero to ring a bell after finished
 - g:asyncrun_mode - 0:async(require vim 7.4.1829) 1:sync 2:shell
 - g:asyncrun_encs - set shell encoding if it's different from `&encoding`, see [encoding](https://github.com/skywind3000/asyncrun.vim/wiki/Quickfix-encoding-problem-when-using-Chinese-or-Japanese)
