@@ -5,6 +5,7 @@
 - [g:asyncrun_bell](#gasyncrun_bell) - non-zero to ring a bell after finished
 - [g:asyncrun_open](#gasyncrun_open) - above zero to open quickfix window at given height after command starts
 - [g:asyncrun_wrapper](#gasyncrun_wrapper) - enable to setup a command prefix
+- [g:asyncrun_rootmarks](#gasyncrun_rootmarks) - root markers which is used for locating project root
 - [g:asyncrun_encs](#gasyncrun_encs) - set shell encoding if it's different from &encoding
 - [g:asyncrun_trim](#gasyncrun_trim) - non-zero to trim the empty lines in the quickfix window.
 - [g:asyncrun_auto](#gasyncrun_auto) - event name to trigger QuickFixCmdPre/QuickFixCmdPost
@@ -78,6 +79,25 @@ let g:asyncrun_wrapper = 'powershell -command'
 ```
 
 Then, powershell is used to execute your command on windows.
+
+## g:asyncrun_rootmarks
+
+a list of file-name markers which is used for locating project root.
+
+- type: `list`
+- default: `['.git', '.svn', '.project', '.root', '.hg']`
+
+The project root is the nearest ancestor directory of the current file which contains one of these directories or files: .svn, .git, .hg, .root or .project. If none of the parent directories contains these root markers, the directory of the current file is used as the project root. 
+
+for examples:
+
+```VimL
+:AsyncRun -cwd=<root> make
+:AsyncRun make -f $(VIM_ROOT)/Makefile
+:AsyncRun -cwd=<root> gcc $(VIM_RELDIR)/$(VIM_FILENAME) -o $(VIM_RELDIR)/$(VIM_FILENOEXT)
+```
+
+Macro `<root>` or `$(VIM_ROOT)` will be expanded as project root directory in your command. ee [Project Root](https://github.com/skywind3000/asyncrun.vim/wiki/Project-Root) for details.
 
 ## g:asyncrun_open
 
