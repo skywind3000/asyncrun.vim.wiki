@@ -1,4 +1,4 @@
-## Option Summary
+# Option Summary
 
 - [g:asyncrun_exit](#gasyncrun_exit) - script will be executed after finished
 - [g:asyncrun_bell](#gasyncrun_bell) - non-zero to ring a bell after finished
@@ -10,7 +10,7 @@
 - g:asyncrun_timer - how many messages should be inserted into quickfix every 100ms interval.
 - g:asyncrun_wrapper - enable to setup a command prefix.
 
-## Option Details
+# Option Details
 
 ### g:asyncrun_exit
 
