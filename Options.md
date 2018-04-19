@@ -17,3 +17,11 @@
 - type: `string`
 - default: `''`
 
+A text of vimscript to run when job finished. eg:
+
+```VimL
+let g:asyncrun_exit = "silent call system('afplay ~/.vim/notify.wav &')"
+```
+
+You can play a sound on Mac OS X when job finished like this.
+
