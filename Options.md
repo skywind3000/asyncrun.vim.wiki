@@ -10,6 +10,8 @@
 - [g:asyncrun_auto](#gasyncrun_auto) - event name to trigger QuickFixCmdPre/QuickFixCmdPost
 - [g:asyncrun_timer](#gasyncrun_timer) - how many messages should be inserted into quickfix every 100ms interval
 - [g:asyncrun_local](#gasyncrun_local) - enable use local value of `errorformat`
+- [g:asyncrun_shell](#gasyncrun_shell) - override the value of vim's `shell` option.
+- [g:asyncrun_shellflag](#gasyncrun_shellflag) - override the value of vim's `shellcmdflag` option.
 
 # Option Details
 
