@@ -13,3 +13,7 @@
 ## Option Details
 
 ### g:asyncrun_exit - define a script which will be executed after finished.
+
+type: string
+default value: `''`
+
