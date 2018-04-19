@@ -27,9 +27,16 @@ let g:asyncrun_exit = "silent call system('afplay ~/.vim/notify.wav &')"
 
 You can play a sound on Mac OS X when job finished like this.
 
+### g:asyncrun_bell
+
+- type: `integer`
+- default: `0`
+
+Ring the bell if set it to non-zero.
+
 ### g:asyncrun_mode
 
-This option indicate how to start the job. 
+This option indicates how to start the job. 
 
 - type: `integer`
 - default: `0`
