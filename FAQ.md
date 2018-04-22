@@ -86,8 +86,8 @@ An alternative way is to set the environment variable `PYTHONUNBUFFERED` to disa
 Same problem like previous one. But there is no environment variable for C/C++ program, you can use this at beginning of your program:
 
 ```cpp
-setvbuf(stdout, NULL, _IONBF, 0);
+setbuf(stdout, NULL);
 ```
 
-to disable buffering, or call `fflush(stdout)` manually after every `printf`.
+to disable buffering, or call `fflush(stdout)` manually after every `printf`. see [stdout-buffering](https://eklitzke.org/stdout-buffering)
 
