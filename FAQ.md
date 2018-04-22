@@ -89,5 +89,5 @@ Same problem like previous one. But there is no environment variable for C/C++ p
 setbuf(stdout, NULL);
 ```
 
-to disable buffering, or call `fflush(stdout)` manually after every `printf`. see [stdout-buffering](https://eklitzke.org/stdout-buffering)
+to disable buffering, or call `fflush(stdout)` manually after every `printf`, see [stdout-buffering](https://eklitzke.org/stdout-buffering).
 
