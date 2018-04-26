@@ -75,6 +75,8 @@ https://github.com/skywind3000/asyncrun.vim/issues/30
 
 https://github.com/skywind3000/asyncrun.vim/issues/58
 
+You can use: `:AsyncRun -raw command` to avoid output matching errorformat when running your program or adjust the errorformat yourself.
+
 ### Can't see the realtime output when running a python script
 
 By default, python will buffer everything written to stdout when running as a background process, you can see nothing until program exit or `sys.stdout.flush()` has been called. 
