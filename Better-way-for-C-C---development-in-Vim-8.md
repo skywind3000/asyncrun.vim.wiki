@@ -1,6 +1,6 @@
 I mainly use vim to write C/C++ codes, and the plugin [AsyncRun](https://github.com/skywind3000/asyncrun.vim) is originated for C/C++ development. Here is a quick glance for speeding up your work flow:
 
-## Configurate
+## Quick setup
 
 ```VimL
 Plug 'skywind3000/asyncrun.vim'
@@ -15,3 +15,5 @@ let g:asyncrun_bell = 1
 " F10 to toggle quickfix window
 nnoremap <F10> :call asyncrun#quickfix_toggle(6)<cr>
 ```
+
+![](doc/simple.png)
