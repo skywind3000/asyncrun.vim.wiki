@@ -131,7 +131,7 @@ All the above environment variables can be used in your `build_advanced.sh`. Usi
 
 ## Grep symbols
 
-Sometimes, If you don't have a well setup environment in you remote linux box, `grep` is the most cheap way to search symbol definition and references among sources. Now we will use F2 to search keyword under cursor:
+Sometimes, If you don't have a well setup environment in you remote linux box, `grep` is the most cheap way to search symbol definition and references among sources. Now we will have F2 to search keyword under cursor:
 
 ```VimL
 if has('win32') || has('win64')
@@ -142,3 +142,5 @@ endif
 ```
 
 The above script will run grep or findstr in your project root directory, and find symbols in only `.c`, `.cpp` and `.h` files. Now we move around the cursor and press F2, the symbol references in current project will be displayed in the quickfix window immediately.
+
+You can improve this script to support more file types in your `vimrc` .
