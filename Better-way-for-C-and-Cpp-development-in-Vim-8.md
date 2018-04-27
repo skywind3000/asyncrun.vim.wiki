@@ -98,7 +98,6 @@ Using the option `-mode=4` on windows will open a new prompt window to run the c
 
 Now it is more like build system in NotePad++ and GEdit. If you are using cmake heavily, you can write a simple shell script located in `~/.vim/script/build.sh` to combine F4 and F7 together: it will update Makefile if CMakeList.txt has been changed, then exectute `make`. 
 
-
 ## Advanced usage
 
 You can also define shell scripts in your dotfiles repository and execute the script with F3:
@@ -130,3 +129,16 @@ $VIM_SVRNAME   - Value of v:servername for +clientserver usage
 
 All the above environment variables can be used in your `build_advanced.sh`. Using the external shell script file can do more complex work then a single command.
 
+## Grep symbols
+
+Sometimes, If you don't have a well setup environment in you remote linux box, `grep` is the most cheap way to search symbol definition and references among sources. Now we will use F2 to search keyword under cursor:
+
+```VimL
+if has('win32') || has('win64')
+    noremap <F2> :AsyncRun! -cwd=<root> grep -n -s -R <C-R><C-W> --include='*.h' --include='*.c*' . <cr>
+else
+    noremap <F2> :AsyncRun! -cwd=<root> findstr /n /s /C:"<C-R><C-W>" *.h *.cpp *.c <cr>
+endif
+```
+
+The above script will run grep or findstr in your project root directory, and find symbols in only `.c`, `.cpp` and `.h` files. Now we move around the cursor and press F2, the symbol references in current project will be displayed in the quickfix window immediately.
