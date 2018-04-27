@@ -88,19 +88,45 @@ nnoremap <silent> <F8> :AsyncRun -cwd=<root> -mode=4 make run <cr>
 
 Using the option `-mode=4` on windows will open a new prompt window to run the command, just like running command line programs in Visual Studio. Now we have these key mappings below:
 
-- F4: (project) update Makefile with cmake.
-- F5: (file) run the single file
-- F6: (project) run project test
-- F7: (project) build project
-- F8: (project) run project
-- F9: (file) compile the single file
+- F4: update Makefile with cmake.
+- F5: run the single file
+- F6: run project test
+- F7: build project
+- F8: run project
+- F9: compile the single file
 - F10: toggle quickfix window
 
-F5：单文件：运行
-F6：项目：测试
-F7：项目：编译
-F8：项目：运行
-F9：单文件：编译
-F10：打开/关闭底部的 quickfix 窗口
-恩，编译和运行基本和 NotePad++ / GEdit 的体验差不多了。如果你重度使用 cmake 的话，你还可以写点小脚本，将 F4 和 F7 的功能合并，检测 CMakeLists.txt 文件改变的话先执行 cmake 更新一下 Makefile，然后再执行 make，否则直接执行 make，这样更自动化些。
+Now it is more like build system in NotePad++ and GEdit. If you are using cmake heavily, you can write a simple shell script located in `~/.vim/script/build.sh` to combine F4 and F7 together: it will update Makefile if CMakeList.txt has been changed, then exectute `make`. 
+
+
+## Advanced usage
+
+You can also define shell scripts in your dotfiles repository and use AsyncRun to execute it:
+
+```VimL
+nnoremap <F3> :AsyncRun sh /path/to/your/dotfiles/script/build_advanced.sh <cr>
+```
+
+The following shell environment variables are defined by AsyncRun:
+
+```text
+$VIM_FILEPATH  - File name of current buffer with full path
+$VIM_FILENAME  - File name of current buffer without path
+$VIM_FILEDIR   - Full path of current buffer without the file name
+$VIM_FILEEXT   - File extension of current buffer
+$VIM_FILENOEXT - File name of current buffer without path and extension
+$VIM_CWD       - Current directory
+$VIM_RELDIR    - File path relativize to current directory
+$VIM_RELNAME   - File name relativize to current directory 
+$VIM_ROOT      - Project root directory
+$VIM_CWORD     - Current word under cursor
+$VIM_CFILE     - Current filename under cursor
+$VIM_GUI       - Is running under gui ?
+$VIM_VERSION   - Value of v:version
+$VIM_COLUMNS   - How many columns in vim's screen
+$VIM_LINES     - How many lines in vim's screen
+$VIM_SVRNAME   - Value of v:servername for +clientserver usage 
+```
+
+All the above environment variables can be used in your `build_advanced.sh`. Using the external shell script file can do more complex work then a single command.
 
