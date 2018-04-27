@@ -137,7 +137,7 @@ Sometimes, If you don't have a well setup environment in you remote linux box, `
 if has('win32') || has('win64')
     noremap <F2> :AsyncRun! -cwd=<root> grep -n -s -R <C-R><C-W> --include='*.h' --include='*.c*' <root> <cr>
 else
-    noremap <F2> :AsyncRun! -cwd=<root> findstr /n /s /C:"<C-R><C-W>" "\%CD\%/*.h" "\%CD\%/*.c*" <cr>
+    noremap <F2> :AsyncRun! -cwd=<root> findstr /n /s /C:"<C-R><C-W>" "\%CD\%\*.h" "\%CD\%\*.c*" <cr>
 endif
 ```
 
