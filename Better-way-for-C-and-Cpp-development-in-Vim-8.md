@@ -73,7 +73,7 @@ If you are using cmake, F4 can be map to update your `Makefile`:
 nnoremap <silent> <F4> :AsyncRun -cwd=<root> cmake . <cr>
 ```
 
-Due to the implementation of c runtime, if the process is running is a non-tty environment, all the data in stdout will be buffered until process exits. So, there must be a `fflush(stdout)` after your `printf` statement if you want to see the real-time output. or you can close the stdout buffer at the beginning by
+Due to the implementation of C runtime, if the process is running is a non-tty environment, all the data in stdout will be buffered until process exits. So, there must be a `fflush(stdout)` after your `printf` statement if you want to see the real-time output. or you can close the stdout buffer at the beginning by
 
 ```c
 setbuf(stdout, NULL);
@@ -86,7 +86,7 @@ nnoremap <silent> <F5> :AsyncRun -cwd=$(VIM_FILEDIR) -mode=4 "$(VIM_FILEDIR)/$(V
 nnoremap <silent> <F8> :AsyncRun -cwd=<root> -mode=4 make run <cr>
 ```
 
-Using the option `-mode=4` on windows will open a new prompt window to run the command, just like running command line programs in Visual Studio. Now we have these key mappings below:
+Using the option `-mode=4` on windows will open a new prompt window to run the command, just like running command line programs in Visual Studio. Finally, we have these key mappings below:
 
 - F4: update Makefile with cmake.
 - F5: run the single file
@@ -96,7 +96,7 @@ Using the option `-mode=4` on windows will open a new prompt window to run the c
 - F9: compile the single file
 - F10: toggle quickfix window
 
-Now it is more like build system in NotePad++ and GEdit. If you are using cmake heavily, you can write a simple shell script located in `~/.vim/script/build.sh` to combine F4 and F7 together: it will update Makefile if CMakeList.txt has been changed, then exectute `make`. 
+It is more like build system in NotePad++ and GEdit. If you are using cmake heavily, you can write a simple shell script located in `~/.vim/script/build.sh` to combine F4 and F7 together: it will update Makefile if CMakeList.txt has been changed, then exectute `make`. 
 
 ## Advanced usage
 
