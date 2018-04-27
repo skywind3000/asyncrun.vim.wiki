@@ -22,7 +22,7 @@ When you input `:AsyncRun echo hello` in the command line:
 
 You will see the realtime command output in the open quickfix window.
 
-## Compile and run a single C/C++ file
+## Compile and run a single file
 
 Let's take a look at single file compilation, just like the build system in sublime, we can setup F9 for this:
 
@@ -40,7 +40,7 @@ The double quotation mark is used to handle path names containing spaces. The op
 
 Another option `-raw` means the output will not be matched by vim's errorformat, and will be displayed in quickfix as what it is. Now you can compile your file with F9, check the compilation errors in quickfix window and press F5 to run the binary.
 
-## Build C/C++ project
+## Build C/C++ projects
 
 No matter what build tool you are using, `make` or `cmake`, project building means acting to a group of files. It requires locating the project root directory. AsyncRun uses a simple method called `root markers` to identify the project root. The Project Root is identified as the nearest ancestor directory of the current file which contains one of these directories or files:
 
