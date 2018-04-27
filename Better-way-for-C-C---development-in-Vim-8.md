@@ -16,4 +16,9 @@ let g:asyncrun_bell = 1
 nnoremap <F10> :call asyncrun#quickfix_toggle(6)<cr>
 ```
 
-![](doc/simple.png)
+When you input `:AsyncRun echo hello` in the command line:
+
+![](https://github.com/skywind3000/asyncrun.vim/raw/master/doc/simple.png)
+
+You will see the realtime command output in the open quickfix window.
+
