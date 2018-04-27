@@ -1,4 +1,4 @@
-I mainly use vim to write C/C++ codes, and the plugin [AsyncRun](https://github.com/skywind3000/asyncrun.vim) for is originated for C/C++ development. I continue updating it for almost 2 years. Here is a quick glance for speeding up your work flow:
+I mainly use vim to write C/C++ codes, and the plugin [AsyncRun](https://github.com/skywind3000/asyncrun.vim) is originated for C/C++ development. I continue updating it for almost 2 years. Here is a quick glance for speeding up your work flow:
 
 ## Quick setup
 
