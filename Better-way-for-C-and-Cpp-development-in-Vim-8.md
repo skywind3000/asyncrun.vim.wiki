@@ -104,7 +104,7 @@ Now it is more like build system in NotePad++ and GEdit. If you are using cmake 
 You can also define shell scripts in your dotfiles repository and use AsyncRun to execute it:
 
 ```VimL
-nnoremap <F3> :AsyncRun sh /path/to/your/dotfiles/script/build_advanced.sh <cr>
+nnoremap <F3> :AsyncRun -cwd=<root> sh /path/to/your/dotfiles/script/build_advanced.sh <cr>
 ```
 
 The following shell environment variables are defined by AsyncRun:
