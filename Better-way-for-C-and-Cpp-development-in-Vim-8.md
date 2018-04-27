@@ -48,7 +48,7 @@ No matter what build tool you are using, `make` or `cmake`, project building mea
 .svn .git .hg .root .project
 ```
 
-If none of the parent directories contains these root markers, the directory of the current file is used as the project root. Now we can use either `<root>` or `$(VIM_ROOT)` to represent the project root. and F7 can be setup to build the current project:
+If none of the parent directories contains these root markers, the directory of the current file is used as the project root. This enables us to use either `<root>` or `$(VIM_ROOT)` to represent the project root. and F7 can be setup to build the current project:
 
 ```VimL
 nnoremap <silent> <F7> :AsyncRun -cwd=<root> make <cr>
