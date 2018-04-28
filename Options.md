@@ -145,7 +145,7 @@ Set to non-zero to enable saving file(s) before executing the command.
 - type: `integer`
 - default: `0`
 
-`0` for no save, `1` for save current buffer and `2` for save all modified buffers. This option has lower priority than `AsyncRun`'s `-save` option and could be override by it.
+`0` for skip, `1` for saving current buffer and `2` for saving all modified buffers. This option has lower priority than `AsyncRun`'s `-save` option and could be override by it.
 
 ## g:asyncrun_timer
 
