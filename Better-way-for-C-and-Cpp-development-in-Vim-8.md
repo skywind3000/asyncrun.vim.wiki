@@ -54,9 +54,9 @@ If none of the parent directories contains these root markers, the directory of 
 nnoremap <silent> <F7> :AsyncRun -cwd=<root> make <cr>
 ```
 
-What if your project is not in any git or subversion repository, how to tell AsyncRun this is my project root ? It's very simple, just put an empty `.root` file in your project root.
+What if your project is not in any git or subversion repository ? how to tell AsyncRun this is my project root ? It's very simple, just put an empty `.root` file in your project root.
 
-move on, setup F8 to run the project:
+Let's move on, setup F8 to run the project:
 
 ```VimL
 nnoremap <silent> <F8> :AsyncRun -cwd=<root> -raw make run <cr>
