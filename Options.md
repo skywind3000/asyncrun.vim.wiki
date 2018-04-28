@@ -9,6 +9,7 @@
 - [g:asyncrun_encs](#gasyncrun_encs) - set shell encoding if it's different from &encoding
 - [g:asyncrun_trim](#gasyncrun_trim) - non-zero to trim the empty lines in the quickfix window.
 - [g:asyncrun_auto](#gasyncrun_auto) - event name to trigger QuickFixCmdPre/QuickFixCmdPost
+- [g:asyncrun_save](#gasyncrun_save) - non-zero to save current(1) or all(2) modified buffer(s) before executing
 - [g:asyncrun_timer](#gasyncrun_timer) - how many messages should be inserted into quickfix every 100ms interval
 - [g:asyncrun_local](#gasyncrun_local) - enable use local value of `errorformat`
 - [g:asyncrun_shell](#gasyncrun_shell) - override the value of vim's `shell` option.
@@ -136,6 +137,15 @@ non-zero to trim the empty lines in the quickfix window.
 - default: `''`
 
 event name to trigger QuickFixCmdPre/QuickFixCmdPost, see [FAQ](https://github.com/skywind3000/asyncrun.vim/wiki/FAQ#can-asyncrunvim-trigger-an-autocommand-quickfixcmdpost-to-get-some-plugin-like-errormaker-processing-the-content-in-quickfix-)
+
+## g:asyncrun_save
+
+Set to non-zero to enable saving file(s) before executing the command.
+
+- type: `integer`
+- default: `0`
+
+`0` for no save, `1` for save current buffer and `2` for save all modified buffers. This option has lower priority than `AsyncRun`'s `-save` option and could be override by it.
 
 ## g:asyncrun_timer
 
