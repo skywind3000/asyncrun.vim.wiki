@@ -56,7 +56,7 @@ nnoremap <silent> <F7> :AsyncRun -cwd=<root> make <cr>
 
 What if your current project is not in any git or subversion repository ? How to find out where is my project root ? It's very simple, just put an empty `.root` file in your project root, it will be located easily.
 
-Let's move on, setup F8 to run the project:
+Let's move on, setup F8 to run the current project:
 
 ```VimL
 nnoremap <silent> <F8> :AsyncRun -cwd=<root> -raw make run <cr>
