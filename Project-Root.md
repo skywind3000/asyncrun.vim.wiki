@@ -20,7 +20,7 @@ The **Project Root** is the nearest ancestor directory of the current file which
 
 	.svn .git .hg .root .project
 
-If none of the parent directories contains these **root markers**, the directory of the current file is used as the project root. 
+If none of the parent directories contains these **root markers**, the directory of the current file is used as the project root. If your current project is not in any git or subversion repository, just put an empty .root file in your project root, AsyncRun will take it as the project root.
 
 ## Config Root Markers
 
