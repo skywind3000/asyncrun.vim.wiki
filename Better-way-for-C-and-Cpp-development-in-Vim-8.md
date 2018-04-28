@@ -45,7 +45,7 @@ Another option `-raw` means the output will not be matched by vim's errorformat,
 No matter what build tool you are using, `make` or `cmake`, project building means acting to a group of files. It requires locating the project root directory. AsyncRun uses a simple method called `root markers` to identify the project root. The Project Root is identified as the nearest ancestor directory of the current file which contains one of these directories or files:
 
 ```text
-.svn .git .hg .root .project
+let g:asyncrun_rootmarks = ['.svn', '.git', '.root', '_darcs', 'build.xml'] 
 ```
 
 If none of the parent directories contains these root markers, the directory of the current file is used as the project root. This enables us to use either `<root>` or `$(VIM_ROOT)` to represent the project root. and F7 can be setup to build the current project:
@@ -54,7 +54,7 @@ If none of the parent directories contains these root markers, the directory of 
 nnoremap <silent> <F7> :AsyncRun -cwd=<root> make <cr>
 ```
 
-What if your current project is not in any git or subversion repository ? How to find out where is my project root ? It's very simple, just put an empty `.root` file in your project root, it will be located easily.
+What if your current project is not in any git or subversion repository ? How to find out where is my project root ? It's very simple, just put an empty `.root` file in your project root, it has been defined in `g:asyncrun_rootmarks` just now.
 
 Let's move on, setup F8 to run the current project:
 
