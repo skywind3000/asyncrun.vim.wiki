@@ -143,6 +143,6 @@ else
 endif
 ```
 
-The above script will run grep or findstr in your project root directory, and find symbols in only `.c`, `.cpp` and `.h` files. Now we move around the cursor and press F2, the symbol references in current project will be displayed in the quickfix window immediately.
+The above script will run grep or findstr in your project root directory, and find symbols in only `.c`, `.cpp` and `.h` files. When we move around the cursor and press F2, the symbol references in current project will be displayed in the quickfix window immediately.
 
 You can improve this script to support more file types in your `vimrc` .
