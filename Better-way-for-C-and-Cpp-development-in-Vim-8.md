@@ -137,9 +137,11 @@ Sometimes, If you don't have a well setup environment in you remote linux box, `
 
 ```VimL
 if has('win32') == 0 && has('win64') == 0
-    noremap <F2> :AsyncRun! -cwd=<root> grep -n -s -R <C-R><C-W> --include='*.h' --include='*.c*' '<root>' <cr>
+    noremap <silent><F2> :AsyncRun! -cwd=<root> grep -n -s -R <C-R><C-W> 
+            \ --include='*.h' --include='*.c*' '<root>' <cr>
 else
-    noremap <F2> :AsyncRun! -cwd=<root> findstr /n /s /C:"<C-R><C-W>" "\%CD\%\*.h" "\%CD\%\*.c*" <cr>
+    noremap <silent><F2> :AsyncRun! -cwd=<root> findstr /n /s /C:"<C-R><C-W>" 
+            \ "\%CD\%\*.h" "\%CD\%\*.c*" <cr>
 endif
 ```
 
