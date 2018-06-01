@@ -136,7 +136,7 @@ All the above environment variables can be used in your `build_advanced.sh`. Usi
 Sometimes, If you don't have a well setup environment in you remote linux box, `grep` is the most cheap way to search symbol definition and references among sources. Now we will have F2 to search keyword under cursor:
 
 ```VimL
-if has('win32') || has('win64')
+if has('win32') == 0 && has('win64') == 0
     noremap <F2> :AsyncRun! -cwd=<root> grep -n -s -R <C-R><C-W> --include='*.h' --include='*.c*' '<root>' <cr>
 else
     noremap <F2> :AsyncRun! -cwd=<root> findstr /n /s /C:"<C-R><C-W>" "\%CD\%\*.h" "\%CD\%\*.c*" <cr>
