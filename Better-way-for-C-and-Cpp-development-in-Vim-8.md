@@ -12,9 +12,6 @@ let g:asyncrun_open = 6
 " ring the bell to notify you job finished
 let g:asyncrun_bell = 1
 
-" enable stdin on windows to suppress cmake stdin warning
-let g:asyncrun_stdin = has('win32') || has('win64')
-
 " F10 to toggle quickfix window
 nnoremap <F10> :call asyncrun#quickfix_toggle(6)<cr>
 ```
