@@ -34,6 +34,8 @@ Here is another accurate form on both windows and unix:
 
 Macros wrapped by `$(...)` are expanded by asyncrun with a string replacing.
 
+(EDIT: there is since has("patch-7.4.191") the filename modifier :S, so :make %:S will work)
+
 ### Since when we have the $(...) macros, why there are still some '%...' macros ?
 
 Any string starting with a '%', '<' or '#' in vim's command line will be expanded and escaped by vim (see: ":help filename-modifiers"). Only "$(...)" are handled by asyncrun.
