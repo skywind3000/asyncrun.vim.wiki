@@ -6,8 +6,9 @@ There is a `-mode=?` option can allow you specify how to run your command.
 |--|--|
 | async | default behavior, run async command and output to quickfix window |
 | bang | same as `!` |
-| os | (windows only) open a new cmd.exe window and run your command in it |
 | term | open a reusable built-in terminal window and run your command |
+| os | (windows only) open a new cmd.exe window and run your command in it |
+
 
 ## Run command with traditional bang (`!`) command
 
@@ -28,14 +29,6 @@ When you are using `AsyncRun -mode=bang`, environment variables (eg `$VIM_FILEDI
 
 Sometimes it is helpful than directly using `!`.
 
-## Run command in a new cmd.exe window
-
-If you are using GVim on Windows. The `-mode=os` option can use a new cmd.exe window:
-
-![](https://github.com/skywind3000/asyncrun.vim/raw/master/images/mode_os.png)
-
-Like most windows editors/IDEs, execute program in an external cmd window.
-
 ## Run command in a reusable built-in terminal window
 
 When you are using `-mode=terminal` or `-mode=term` like:
@@ -55,3 +48,12 @@ If there is an existing terminal window in the current tabpage, AsyncRun will us
 In addition, if the only one existing terminal window is still running the child process, it cannot be reused and a new terminal window will open to prevent overriding an active terminal session.
 
 This feature is available for vim 8.1 / neovim 0.3 or later.
+
+
+## Run command in a new cmd.exe window
+
+If you are using GVim on Windows. The `-mode=os` option can use a new cmd.exe window:
+
+![](https://github.com/skywind3000/asyncrun.vim/raw/master/images/mode_os.png)
+
+Like most windows editors/IDEs, execute program in an external cmd window.
