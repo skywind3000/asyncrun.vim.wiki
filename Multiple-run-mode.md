@@ -52,4 +52,6 @@ Parameter `-pos` can be one of `tab`, `left`, `right`, `top` and `bottom` to ind
 
 If there is an existing terminal window in the current tabpage, AsyncRun will use it without opening a new one. This is more efficient than directly using `:term xxx`, especially when you run a command for multiple times, it will not open a lot of terminal window and force you close them one by one. 
 
+In addition, if the only one existing terminal window is still running the child process, it cannot be reused and a new terminal window will open to prevent overriding an active terminal session.
+
 This feature is available for vim 8.1 / neovim 0.3 or later.
