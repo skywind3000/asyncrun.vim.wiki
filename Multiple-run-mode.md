@@ -32,5 +32,5 @@ Sometimes it is helpful than directly using `!`.
 
 If you are using GVim on Windows. The `-mode=os` option can use a new cmd.exe window:
 
-![](https://raw.githubusercontent.com/skywind3000/asyncrun.vim/master/images/mode_os.png)
+![](https://github.com/skywind3000/asyncrun.vim/raw/master/images/mode_os.png)
 
