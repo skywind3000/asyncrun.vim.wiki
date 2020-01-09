@@ -38,14 +38,16 @@ Like most windows editors/IDEs, execute program in an external cmd window.
 
 ## Run command in a reusable built-in terminal window
 
-When you are using `-mode=terminal` like:
+When you are using `-mode=terminal` or `-mode=term` like:
 
 ```VimL
 :AsyncRun -mode=term [-pos=?] [-rows=N] [-cols=N]  COMMAND
 ```
 
-AsyncRun will open a new terminal window or reuse an existing one to run your command:
+AsyncRun will open a new terminal window to run your command:
 
 ![](https://github.com/skywind3000/asyncrun.vim/raw/master/images/mode_term.png)
 
 Parameter `-pos` can be one of `tab`, `left`, `right`, `top` and `bottom` to indicate where you want to open the terminal. The window size can be indicated by `-rows` and `-cols`.
+
+If there is an existing terminal window in the current tabpage, AsyncRun will use it without opening a new one.
