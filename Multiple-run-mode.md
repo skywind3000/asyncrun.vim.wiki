@@ -11,6 +11,21 @@ There is a `-mode=?` option can allow you specify how to run your command.
 
 ## Run command with traditional bang (`!`) command
 
-You may ask, why there is still a `-mode=bang` since you can use `:!command` directly. The reason is asyncrun can setup environment variables (`$VIM_FILEPATH`, `$VIM_ROOT`, .. etc) and can help you change directory (`-cwd`) before execution.
+You may ask, why there is still a `-mode=bang` since you can use `:!command` directly. The reason is asyncrun can setup environment variables and can help you change directory (`-cwd`) before execution:
+
+```VimL
+:AsyncRun -mode=bang -cwd=<root> gcc -c "$(VIM_FILENAME)"
+```
+
+is different with:
+
+```VimL
+:!gcc abc.c -o abc
+```
+
+When you are using `AsyncRun -mode=bang`, environment variables (eg `$VIM_FILEDIR`, `$VIM_ROOT` and `$VIM_SVRNAME` ..etc)
+ can be setup and you can indicate `-cwd=?` to indicate where to run the command (eg, in current project root).
+
+Sometimes it is helpful than directly using `!`.
 
 ## Run comand in a new cmd.exe window
