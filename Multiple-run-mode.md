@@ -41,7 +41,7 @@ Like most windows editors/IDEs, execute program in an external cmd window.
 When you are using `-mode=terminal` like:
 
 ```VimL
-:AsyncRun -mode=terminal [-pos=?] [-rows=N] [-cols=N]  COMMAND
+:AsyncRun -mode=term [-pos=?] [-rows=N] [-cols=N]  COMMAND
 ```
 
 AsyncRun will open a new terminal window or reuse an existing one to run your command:
