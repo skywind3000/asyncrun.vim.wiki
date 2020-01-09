@@ -8,7 +8,7 @@
 - [Quickfix encoding problem when using Chinese or Japanese](https://github.com/skywind3000/asyncrun.vim/wiki/Quickfix-encoding-problem-when-using-Chinese-or-Japanese)
 - [Example for updating and adding cscope files](https://github.com/skywind3000/asyncrun.vim/wiki/Example-for-updating-and-adding-cscope)
 - [The project root directory of the current file](https://github.com/skywind3000/asyncrun.vim/wiki/Project-Root)
-- [Specify how to run your command](https://github.com/skywind3000/asyncrun.vim/wiki/Multiple-run-mode)
+- [Specify how to run your command](https://github.com/skywind3000/asyncrun.vim/wiki/Specify-how-to-run-your-command)
 
 ## Further
 
