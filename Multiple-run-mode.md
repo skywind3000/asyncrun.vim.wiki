@@ -29,3 +29,6 @@ When you are using `AsyncRun -mode=bang`, environment variables (eg `$VIM_FILEDI
 Sometimes it is helpful than directly using `!`.
 
 ## Run comand in a new cmd.exe window
+
+If you are using GVim on Windows. The `-mode=os` option can use a new cmd.exe window:
+
