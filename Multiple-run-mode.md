@@ -57,6 +57,8 @@ It will work like:
 
 ![](https://github.com/skywind3000/asyncrun.vim/raw/master/images/mode_term_2.png)
 
+The whole tabpage is used for the terminal.
+
 A little difference between tabs and splits is that when you are using `-pos=tab`, asyncrun will always open a new tabpage for the terminal instead of reusing the old ones.
 
 
