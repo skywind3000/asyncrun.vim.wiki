@@ -47,6 +47,21 @@ If there is an existing terminal window in the current tabpage, AsyncRun will us
 
 In addition, if the only one existing terminal window is still running the child process, it cannot be reused and a new terminal window will open to prevent overriding an active terminal session.
 
+If your screen is small, a split window is not enough to display your terminal, you can use a tabpage:
+
+```VimL
+:AsyncRun -mode=term -pos=term ls -la /usr
+```
+
+It will work like:
+
+![](https://github.com/skywind3000/asyncrun.vim/raw/master/images/mode_term_2.png)
+
+The whole tabpage is used for the terminal.
+
+A little difference between tabs and splits is that when you are using `-pos=tab`, asyncrun will always open a new tabpage for the terminal instead of reusing the old ones.
+
+
 This feature is available for vim 8.1 / neovim 0.3 or later.
 
 
