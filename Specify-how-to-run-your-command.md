@@ -34,7 +34,7 @@ Sometimes it is helpful than directly using `!`.
 When you are using `-mode=terminal` or `-mode=term` like:
 
 ```VimL
-:AsyncRun -mode=term [-pos=?] [-rows=N] [-cols=N] {cmd}
+:AsyncRun -mode=term [-pos=?] [-rows=N] [-cols=N] [-focus=0] {cmd}
 ```
 
 AsyncRun will open a new terminal window to run your command:
