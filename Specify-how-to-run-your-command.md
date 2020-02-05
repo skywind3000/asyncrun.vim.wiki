@@ -50,7 +50,7 @@ In addition, if the only one existing terminal window is still running the child
 If your screen is small, a split window is not enough to display your terminal, you can use a tabpage:
 
 ```VimL
-:AsyncRun -mode=term -pos=term ls -la /usr
+:AsyncRun -mode=term -pos=tab ls -la /usr
 ```
 
 It will work like:
