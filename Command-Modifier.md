@@ -21,4 +21,5 @@ The `-program=msys`, `-program=wsl` are both implemented as a new command modifi
 c:\windows\sysnative\wsl.exe ls
 ```
 
+And replace any thing like `$(WSL_FILENAME)` and `$(WSL_FILEPATH)` in your command.
 
