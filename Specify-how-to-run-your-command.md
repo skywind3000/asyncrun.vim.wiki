@@ -39,7 +39,7 @@ When you are using `-mode=terminal` or `-mode=term` like:
 
 AsyncRun will open a new terminal window to run your command:
 
-![](https://github.com/skywind3000/asyncrun.vim/raw/master/images/mode_term.png)
+![](https://skywind3000.github.io/images/p/asyncrun/mode_term.png)
 
 Parameter `-pos` can be one of `tab`, `current`, `left`, `right`, `top` and `bottom` to indicate where you want to open the terminal. The window size can be indicated by `-rows` and `-cols`.
 
@@ -55,7 +55,7 @@ If your screen is small, a split window is not enough to display your terminal, 
 
 It will work like:
 
-![](https://github.com/skywind3000/asyncrun.vim/raw/master/images/mode_term_2.png)
+![](https://skywind3000.github.io/images/p/asyncrun/mode_term_2.png)
 
 The whole tabpage is used for the terminal.
 
@@ -69,6 +69,6 @@ This feature is available for vim 8.1 / neovim 0.3 or later.
 
 If you are using GVim on Windows. The `-mode=os` option can use a new cmd.exe window:
 
-![](https://github.com/skywind3000/asyncrun.vim/raw/master/images/mode_os.png)
+![](https://skywind3000.github.io/images/p/asyncrun/mode_os.png)
 
 Like most windows editors/IDEs, execute program in an external cmd window.
