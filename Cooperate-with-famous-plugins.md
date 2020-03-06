@@ -11,7 +11,7 @@ let g:asyncrun_auto = "make"
 
 This will execute an "doautocmd QuickFixCmdPre make" before executing and "doautocmd QuickFixCmdPost make" after job finished, which will get `errormaker` to read and process the content of quickfix window:
 
-![](https://raw.githubusercontent.com/skywind3000/asyncrun.vim/master/doc/errormarker.jpg)
+![](https://skywind3000.github.io/images/p/asyncrun/errormarker.jpg)
 
 Now when any AsyncRun command completes, `errormaker` will show the markers and ballons on the errors and warnings of source file. It's pretty cool. 
 
@@ -67,7 +67,7 @@ compatible with the plugins who offered a ':Make' (like vim-dispatch and vim-bui
 It is unwise to add a ':Make' command directly in asyncrun.vim, which may lead to conflict with other plugins.
 After adding these lines, `Gpush` and `Gfetch` in vim-fugitive now can behave like a common asyncrun command:
 
-![](https://raw.githubusercontent.com/skywind3000/asyncrun.vim/master/doc/cooperate_with_fugitive.gif)
+![](https://skywind3000.github.io/images/p/asyncrun/cooperate_with_fugitive.gif)
 
 One more thing, don't forget to disable plugins like vim-dispatch and vim-build-tools-wrapper, which will override your `:Make` definition in your .vimrc to get it work.
 
