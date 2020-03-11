@@ -25,7 +25,7 @@ function! s:run_tmux(opts)
     " getcwd() in the runner function is the target directory defined in `-cwd=xxx`  
     let cwd = getcwd()   
     call VimuxRunCommand('cd ' . shellescape(cwd) . '; ' . a:opts.cmd)
-endfunc
+endfunction
 
 let g:asyncrun_runner = get(g:, 'asyncrun_runner', {})
 let g:asyncrun_runner.tmux = function('s:run_tmux')
