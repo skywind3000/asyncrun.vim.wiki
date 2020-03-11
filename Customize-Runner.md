@@ -15,7 +15,7 @@ Than use:
 :AsyncRun -mode=term -pos=test ls -la $(VIM_FILEDIR)
 ```
 
-## Run command in tmux
+## Run command in tmux pane
 
 When we want to run command in a tmux pane, we can use [vimux](https://github.com/benmills/vimux) for this:
 
