@@ -1,4 +1,4 @@
-## Add additional runner
+## Add New Runner
 
 ```VimL
 function! s:my_runner(opts)
@@ -15,7 +15,7 @@ Than use:
 :AsyncRun -mode=term -pos=test ls -la $(VIM_FILEDIR)
 ```
 
-## Tmux pane
+## Tmux Pane
 
 It is very easy to make the command run in a tmux pane with [vimux](https://github.com/benmills/vimux):
 
@@ -64,9 +64,9 @@ command:
 :AsyncRun -mode=term -pos=gnome  ls -la
 ```
 
-## Gnome-terminal tab
+## Gnome-terminal Tab
 
-Code:
+code:
 
 ```VimL
 function! s:run_gnome_tab(opts)
@@ -83,7 +83,7 @@ let g:asyncrun_runner = get(g:, 'asyncrun_runner', {})
 let g:asyncrun_runner.gnome_tab = function('s:run_gnome_tab')
 ```
 
-Command:
+command:
 
 ```VimL
 :AsyncRun -mode=term -pos=gnome_tab  ls -la
