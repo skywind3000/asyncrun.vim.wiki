@@ -17,7 +17,7 @@ Than use:
 
 ## Tmux pane
 
-When we want to run command in a tmux pane, we can use [vimux](https://github.com/benmills/vimux) for this:
+It is very easy to make the command run in a tmux pane with [vimux](https://github.com/benmills/vimux):
 
 ```VimL
 function! s:run_tmux(opts)
@@ -37,3 +37,54 @@ And you are able to use:
 :AsyncRun -mode=term -pos=tmux ls -la
 ```
 
+You can specify pane position (vertical or horizontal) and size, just check vimux's doc.
+
+## Gnome-terminal
+
+code:
+
+```VimL
+function! s:run_gnome(opts)
+    let cmds = []
+    let cmds += ['cd ' . shellescape(getcwd()) ]
+    let cmds += [a:opts.cmd]
+    let cmds += ['read -n1 -rsp "press any key to continue ..."']
+    let text = shellescape(join(cmds, ";"))
+    let command = 'gnome-terminal -- bash -c ' . text
+    call system(command . ' &')
+endfunction
+
+let g:asyncrun_runner = get(g:, 'asyncrun_runner', {})
+let g:asyncrun_runner.gnome = function('s:run_gnome')
+```
+
+command:
+
+```
+:AsyncRun -mode=term -pos=gnome  ls -la
+```
+
+## Gnome-terminal tab
+
+Code:
+
+```VimL
+function! s:run_gnome_tab(opts)
+    let cmds = []
+    let cmds += ['cd ' . shellescape(getcwd()) ]
+    let cmds += [a:opts.cmd]
+    let cmds += ['read -n1 -rsp "press any key to continue ..."']
+    let text = shellescape(join(cmds, ";"))
+    let command = 'gnome-terminal --tab --active -- bash -c ' . text
+    call system(command . ' &')
+endfunction
+
+let g:asyncrun_runner = get(g:, 'asyncrun_runner', {})
+let g:asyncrun_runner.gnome_tab = function('s:run_gnome_tab')
+```
+
+Command:
+
+```VimL
+:AsyncRun -mode=term -pos=gnome_tab  ls -la
+```
