@@ -22,7 +22,7 @@ When we want to run command in a tmux pane, we can use [vimux](https://github.co
 ```VimL
 function! s:run_tmux(opts)
     " asyncrun has temporarily changed dir for you
-    " getcwd() in the runner function is your target directory defined in `-cwd=xxx`  
+    " getcwd() in the runner function is the target directory defined in `-cwd=xxx`  
     let cwd = getcwd()   
     call VimuxRunCommand('cd ' . shellescape(cwd) . '; ' . a:opts.cmd)
 endfunc
