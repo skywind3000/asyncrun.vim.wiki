@@ -1,4 +1,4 @@
-Customized runners can be defined in a dictionary object `g:asyncrun_runner`. When `-mode=term` is given, runner with the name provided by `-pos=?` will be called.
+Customized runners can be defined in a dictionary object `g:asyncrun_runner`. 
 
 ## Add New Runner
 
@@ -16,6 +16,8 @@ Than use:
 ```VimL
 :AsyncRun -mode=term -pos=test ls -la $(VIM_FILEDIR)
 ```
+
+When `-mode=term` is given, runner `test` (provided in `-pos=?`) will be called.
 
 ## Tmux Pane
 
