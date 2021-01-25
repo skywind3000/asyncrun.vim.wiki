@@ -1,3 +1,5 @@
+Customized runners can be defined in a dictionary object `g:asyncrun_runner`. When `-mode=term` is given, runner with the name provided by `-pos=?` will be called.
+
 ## Add New Runner
 
 ```VimL
