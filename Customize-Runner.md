@@ -1,4 +1,4 @@
-Customized runners can be defined in a dictionary object `g:asyncrun_runner`. 
+Customized runners can be defined in a dictionary object `g:asyncrun_runner` and will be called with the name provided in `-pos=?` argument.
 
 ## Add New Runner
 
