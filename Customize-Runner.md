@@ -68,6 +68,10 @@ command:
 :AsyncRun -mode=term -pos=gnome  ls -la
 ```
 
+screenshot:
+
+![](https://github.com/skywind3000/images/raw/master/p/asyncrun_extra/p_gnome_gvim.gif)
+
 ## Gnome-terminal Tab
 
 code:
@@ -92,3 +96,7 @@ command:
 ```VimL
 :AsyncRun -mode=term -pos=gnome_tab  ls -la
 ```
+
+screenshot:
+
+![](https://github.com/skywind3000/images/raw/master/p/asyncrun_extra/p_gnome_tab.gif)
