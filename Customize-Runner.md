@@ -37,6 +37,10 @@ And you are able to use:
 :AsyncRun -mode=term -pos=tmux ls -la
 ```
 
+screenshot:
+
+![](https://github.com/skywind3000/images/raw/master/p/asyncrun_extra/p_tmux.gif)
+
 You can specify pane position (vertical or horizontal) and size, just check vimux's doc.
 
 ## Gnome-terminal
