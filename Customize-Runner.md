@@ -17,7 +17,7 @@ Than use:
 :AsyncRun -mode=term -pos=test ls -la $(VIM_FILEDIR)
 ```
 
-When `-mode=term` is given, runner `test` (provided in `-pos=?`) will be called.
+When `-mode=term` and `-pos=test` are provided, runner `test` will be called. In this example, runner function `s:my_runner` does nothing but display the command in the bottom of your vim. 
 
 ## Tmux Pane
 
