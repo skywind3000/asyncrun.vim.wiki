@@ -1,6 +1,6 @@
 AsyncRun allows you to define new runners to specify how to run your command. It can be useful when you want your commands run in a tmux split or a new gnome-terminal window. 
 
-There is a separated plugin [asyncrun.extra](https://github.com/skywind3000/asyncrun.extra) which provides extra runners to run commands in `gnome-terminal`, `tmux`, `floaterm` and more. You can check this to see if it can fit your needs.
+There is a separated extension [asyncrun.extra](https://github.com/skywind3000/asyncrun.extra) which provides extra runners to run commands in `gnome-terminal`, `tmux`, `floaterm` and more. You can check this to see if it can fit your needs.
 
 ## Add New Runner
 
