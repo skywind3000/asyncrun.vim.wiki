@@ -1,3 +1,43 @@
+# fugitive
+
+simply add a few lines in your .vimrc to get cooperate with [vim-fugitive](https://github.com/tpope/vim-fugitive):
+
+```VimL
+command! -bang -nargs=* -complete=file Make AsyncRun -program=make @ <args>
+```
+
+The '@' sign is a separator to indicate following string is the parameters of 'make'. 
+
+After fugitive commit: https://github.com/tpope/vim-fugitive/commit/d4bcc75ef6449c0e5592513fb1e0a42b017db9ca , 
+You are required to provide your own asynchronous `Gpush` and `Gfetch`:
+
+```VimL
+command! -bang -bar -nargs=* Gpush execute 'AsyncRun<bang> -cwd=' .
+          \ fnameescape(FugitiveGitDir()) 'git push' <q-args>
+command! -bang -bar -nargs=* Gfetch execute 'AsyncRun<bang> -cwd=' .
+          \ fnameescape(FugitiveGitDir()) 'git fetch' <q-args>
+```
+
+Now `Gpush` and `Gfetch` in vim-fugitive can be started with asyncrun. Because vim-fugitive is designed to 
+compatible with the plugins who offered a ':Make' (like vim-dispatch and vim-build-tools-wrapper) in vim:
+
+```VimL
+    if exists(':Make') == 2
+      noautocmd Make
+    else
+      silent noautocmd make!
+      redraw!
+      return 'call fugitive#cwindow()'
+    endif
+```
+
+It is unwise to add a ':Make' command directly in asyncrun.vim, which may lead to conflict with other plugins.
+After adding these lines, `Gpush` and `Gfetch` in vim-fugitive now can behave like a common asyncrun command:
+
+![](https://skywind3000.github.io/images/p/asyncrun/cooperate_with_fugitive.gif)
+
+One more thing, don't forget to disable plugins like vim-dispatch and vim-build-tools-wrapper, which will override your `:Make` definition in your .vimrc to get it work.
+
 # errormarker
 
 [errormarker](https://github.com/mh21/errormarker.vim) is a plugin to highlights and sets error markers for lines with compile errors. It is very handy and has more than 5K downloads in [vim.org](http://www.vim.org/scripts/script.php?script_id=1861).
@@ -41,35 +81,6 @@ There is also a local autocmd option `-auto=?` if you want to trigger the autocm
 
 So, both "g:asyncrun_auto" and "-auto=?" can get errormaker to work.
 
-# fugitive
-
-simply add a few lines in your .vimrc to get cooperate with [vim-fugitive](https://github.com/tpope/vim-fugitive):
-
-```VimL
-command! -bang -nargs=* -complete=file Make AsyncRun -program=make @ <args>
-```
-
-The '@' sign is a separator to indicate following string is the parameters of 'make'. 
-
-Now `Gpush` and `Gfetch` in vim-fugitive can be started with asyncrun. Because vim-fugitive is designed to 
-compatible with the plugins who offered a ':Make' (like vim-dispatch and vim-build-tools-wrapper) in vim:
-
-```VimL
-    if exists(':Make') == 2
-      noautocmd Make
-    else
-      silent noautocmd make!
-      redraw!
-      return 'call fugitive#cwindow()'
-    endif
-```
-
-It is unwise to add a ':Make' command directly in asyncrun.vim, which may lead to conflict with other plugins.
-After adding these lines, `Gpush` and `Gfetch` in vim-fugitive now can behave like a common asyncrun command:
-
-![](https://skywind3000.github.io/images/p/asyncrun/cooperate_with_fugitive.gif)
-
-One more thing, don't forget to disable plugins like vim-dispatch and vim-build-tools-wrapper, which will override your `:Make` definition in your .vimrc to get it work.
 
 # vim-airline
 
