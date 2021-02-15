@@ -8,7 +8,7 @@ command! -bang -nargs=* -complete=file Make AsyncRun -program=make @ <args>
 
 The '@' sign is a separator to indicate following string is the parameters of 'make'. 
 
-After fugitive commit: https://github.com/tpope/vim-fugitive/commit/d4bcc75ef6449c0e5592513fb1e0a42b017db9ca , 
+After fugitive commit: [17db9ca](https://github.com/tpope/vim-fugitive/commit/d4bcc75ef6449c0e5592513fb1e0a42b017db9ca) , 
 You are required to provide your own asynchronous `Gpush` and `Gfetch`:
 
 ```VimL
