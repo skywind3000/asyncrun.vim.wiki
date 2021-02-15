@@ -18,18 +18,7 @@ command! -bang -bar -nargs=* Gfetch execute 'AsyncRun<bang> -cwd=' .
           \ fnameescape(FugitiveGitDir()) 'git fetch' <q-args>
 ```
 
-Now `Gpush` and `Gfetch` in vim-fugitive can be started with asyncrun. Because vim-fugitive is designed to 
-compatible with the plugins who offered a ':Make' (like vim-dispatch and vim-build-tools-wrapper) in vim:
-
-```VimL
-    if exists(':Make') == 2
-      noautocmd Make
-    else
-      silent noautocmd make!
-      redraw!
-      return 'call fugitive#cwindow()'
-    endif
-```
+Now `Gpush` and `Gfetch` in vim-fugitive can be started with asyncrun. 
 
 It is unwise to add a ':Make' command directly in asyncrun.vim, which may lead to conflict with other plugins.
 After adding these lines, `Gpush` and `Gfetch` in vim-fugitive now can behave like a common asyncrun command:
