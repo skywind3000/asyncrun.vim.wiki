@@ -22,6 +22,14 @@ Than use:
 When `-mode=term` and `-pos=test` are provided, runner `test` will be called. In this example, runner function `s:my_runner` does nothing but display the command in the bottom of your vim. 
 
 
+## Get Information
+
+There is a `opts` argument in the runner function, which contains necessary information:
+
+| Field | Description | Example |
+|-|-|
+| cmd | Command String | ls -la |
+
 
 ## Real Example: tmux
 
