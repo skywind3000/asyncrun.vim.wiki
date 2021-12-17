@@ -1,8 +1,8 @@
-AsyncRun allows you to define new runners to specify how to run your command. It can be useful when you want your commands run in a tmux split or a new gnome-terminal window. 
+AsyncRun allows you to define new runners to specify how to run your command. It can be useful when you want your commands run in a tmux split, a new gnome-terminal window, or a [floaterm](https://github.com/voldikss/vim-floaterm) window. 
 
-There is a separated extension [asyncrun.extra](https://github.com/skywind3000/asyncrun.extra) which provides extra runners to run commands in `gnome-terminal`, `tmux`, `floaterm` and more. You can check this to see if it can fit your needs.
+## Basic Way
 
-## Add New Runner
+A runner is a function with one argument `opts` as a dictionary, from which stores the command string, working directory and other parameters passed with `:AsyncRun` command. All the runners must be recorded in a global dictionary `g:asyncrun_runner`, so that AsyncRun can recognize them.
 
 ```VimL
 function! s:my_runner(opts)
