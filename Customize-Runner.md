@@ -2,7 +2,7 @@ AsyncRun allows you to define new runners to specify how to run your command. It
 
 ## Create a New Runner
 
-A runner is a function with one argument `opts` as a dictionary, from which stores the command string, working directory, and other parameters passed with `:AsyncRun` command. All the runners are required to registere in `g:asyncrun_runner` so that AsyncRun can recognize them.
+A runner is a function with one argument `opts` as a dictionary, from which stores the command string, working directory, and other parameters passed with `:AsyncRun` command. All the runners are required to register in `g:asyncrun_runner` so that AsyncRun can recognize them.
 
 ```VimL
 function! s:my_runner(opts)
