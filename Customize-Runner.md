@@ -107,7 +107,7 @@ Screenshot:
 
 ![](https://github.com/skywind3000/images/raw/master/p/asyncrun_extra/p_gnome_gvim.gif)
 
-## More Example
+## More Examples
 
 In the [runner](https://github.com/skywind3000/asyncrun.vim/tree/master/autoload/asyncrun/runner) folder, some pre-included runner script can be found:
 
