@@ -28,14 +28,18 @@ There is a `opts` argument in the runner function, which contains necessary info
 
 | Field | Description | Example |
 |-|-|-|
-| cmd | Command string | ls -la |
+| cmd | Command string (macros have already been expanded here) | ls -la |
 | cwd | Working directory (will be an empty string if not provided) | /home/yourname/github |
-| mode | Running mode | `async`, `terminal`, or `vim` |
-| pos | Runner name or term position | `TAB`, `gnome`, `tmux`, ... |
+| mode | Running mode | `async`, `terminal`/`term`, or `vim` |
+| pos | Runner name or terminal position | `TAB`, `gnome`, `tmux`, ... |
 | option | Runner option passed by `:AsyncRun -option=xxx ...` | ... |
 | close | Close terminal after job finished | `-close=1` |
+| post | A vim script needs to be executed after finished | `-post=echo\ "done"  ls -la` |
+| program | Command modifier | `-program=grep` |
 
-
+If `-cwd=xxx` is provided after `:AsyncRun` command, AsyncRun will temporarily change the 
+current working directory to the target position when calling runner function. So, you can
+either pick the value in `a:opts.cwd` or use the return value from `getcwd()` .
 
 ## Real Example: tmux
 
