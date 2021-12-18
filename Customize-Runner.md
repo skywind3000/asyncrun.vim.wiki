@@ -27,7 +27,7 @@ When `-mode=term` and `-pos=test` are provided, runner `test` will be called. In
 There is a `opts` argument in the runner function, which contains necessary information:
 
 | Field | Description | Example |
-|-|-|
+|-|-|-|
 | cmd | Command String | ls -la |
 
 
