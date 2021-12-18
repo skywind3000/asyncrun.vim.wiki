@@ -41,6 +41,19 @@ If `-cwd=xxx` is provided after `:AsyncRun` command, AsyncRun will temporarily c
 current working directory to the target position when calling runner function. So, you can
 either pick the value in `a:opts.cwd` or use the return value from `getcwd()` .
 
+## Range Mode
+
+When use the `:AsyncRun` command in the range mode, additional information can be use:
+
+| Field | Description | Example |
+|-|-|-|
+| range | > 0 for range mode enabled | 0 |
+| range_top | first line of the range, where range starts | 100 |
+| range_bot | last line of the range, where range ends | 105 |
+| range_buf | buffer id of the document | 1 |
+
+It's good for a new runner to support `range`.
+
 ## Real Example
 
 It is very easy to make the command run in a tmux pane with [vimux](https://github.com/benmills/vimux):
