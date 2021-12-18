@@ -41,7 +41,7 @@ If `-cwd=xxx` is provided after `:AsyncRun` command, AsyncRun will temporarily c
 current working directory to the target position when calling runner function. So, you can
 either pick the value in `a:opts.cwd` or use the return value from `getcwd()` .
 
-## Real Example: tmux
+## Real Example
 
 It is very easy to make the command run in a tmux pane with [vimux](https://github.com/benmills/vimux):
 
@@ -69,3 +69,56 @@ screenshot:
 
 You can specify pane position (vertical or horizontal) and size, just check vimux's doc.
 
+## Separated Script
+
+Another way to create a runner is to create a separated `.vim` file in the folder:
+
+    autoload/asyncrun/runner/
+
+In one of your `runtimepath`, it will be automatically loaded in need. The script is required to provide a `run` function with the full name:
+
+    asyncrun#runner#{name}#run(opts)
+
+For example, see [gnome.vim](https://github.com/skywind3000/asyncrun.vim/blob/master/autoload/asyncrun/runner/gnome.vim) in the `autoload/asyncrun/runner` folder:
+
+```VimL
+function! asyncrun#runner#gnome#run(opts)
+    if !executable('gnome-terminal')
+        return asyncrun#utils#errmsg('gnome-terminal executable not find !')
+    endif
+    let cmds = []
+    let cmds += ['cd ' . shellescape(getcwd()) ]
+    let cmds += [a:opts.cmd]
+    let cmds += ['echo ""']
+    let cmds += ['read -n1 -rsp "press any key to continue ..."']
+    let text = shellescape(join(cmds, ";"))
+    let command = 'gnome-terminal -- bash -c ' . text
+    call system(command . ' &')
+endfunction
+```
+
+Try it with:
+
+```VimL
+:AsyncRun -mode=term -pos=gnome  ls -la
+```
+
+Screenshot:
+
+![](https://github.com/skywind3000/images/raw/master/p/asyncrun_extra/p_gnome_gvim.gif)
+
+## More Example
+
+In the [runner](https://github.com/skywind3000/asyncrun.vim/tree/master/autoload/asyncrun/runner) folder, some pre-included runner script can be found:
+
+| Runner | Description | Requirement | Link |
+|-|-|-|-|
+| `gnome` | run in a new gnome terminal | gnome-terminal | [gnome.vim](autoload/asyncrun/runner/gnome.vim) |
+| `gnome_tab` | run in a new gnome terminal tab | gnome-terminal | [gnome_tab.vim](autoload/asyncrun/runner/gnome_tab.vim) |
+| `xterm` | run in a xterm window | xterm | [xterm.vim](autoload/asyncrun/runner/xterm.vim) |
+| `tmux` | run in a separated tmux pane | [Vimux](https://github.com/preservim/vimux) | [tmux.vim](autoload/asyncrun/runner/tmux.vim) |
+| `floaterm` | run in a new floaterm window | [floaterm](https://github.com/voldikss/vim-floaterm) | [floaterm.vim](autoload/asyncrun/runner/floaterm.vim) |
+| `floaterm_reuse` | run in a reusable floaterm window | [floaterm](https://github.com/voldikss/vim-floaterm) | [floaterm_reuse.vim](autoload/asyncrun/runner/floaterm.vim) |
+| `quickui` | run in a quickui window | [vim-quickui](https://github.com/skywind3000/vim-quickui) | [quickui.vim](autoload/asyncrun/runner/quickui.vim) |
+
+They can be a good reference if you want to create a new runner.
