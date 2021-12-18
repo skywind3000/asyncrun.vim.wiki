@@ -1,4 +1,4 @@
-AsyncRun provides enough flexibility and the possibility to customize various details of how to run a command. User-defined runners allow you to specify how to run your command by creating a new runner. It's very helpful when you want a command run in a `tmux` split, a new `gnome-terminal` window, or a [floaterm](https://github.com/voldikss/vim-floaterm) window. 
+AsyncRun provides enough flexibility and the possibility to customize various details of how to run a command. User-defined runners allow you to customize how to run your command by creating a new runner. It's very helpful when you want a command run in a `tmux` split, a new `gnome-terminal` window, or a [floaterm](https://github.com/voldikss/vim-floaterm) window. 
 
 ## Create a New Runner
 
