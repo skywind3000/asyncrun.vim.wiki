@@ -28,7 +28,11 @@ There is a `opts` argument in the runner function, which contains necessary info
 
 | Field | Description | Example |
 |-|-|-|
-| cmd | Command String | ls -la |
+| cmd | Command string | ls -la |
+| cwd | Working directory (will be an empty string if not provided) | /home/yourname/github |
+| mode | Running mode | `quickfix`, or `terminal` |
+| pos | Terminal Position or runner name | 'tab', 'bottom', 'TAB', ... |
+
 
 
 ## Real Example: tmux
