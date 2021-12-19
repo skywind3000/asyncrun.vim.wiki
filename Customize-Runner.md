@@ -52,7 +52,7 @@ When use the `:AsyncRun` command in the range mode, additional information can b
 | range_bot | last line of the range, where range ends | 105 |
 | range_buf | buffer id of the document | 1 |
 
-It's good for a new runner to support `range`.
+Range support is not compulsory for runners, but it would be nice to provide this feature.
 
 ## Real Example
 
