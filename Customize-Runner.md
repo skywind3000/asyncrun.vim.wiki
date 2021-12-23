@@ -26,18 +26,18 @@ When `-mode=term` and `-pos=test` are provided, runner `test` will be called. In
 
 There is a `opts` argument in the runner function, which contains necessary information:
 
-| Field | Requirement | Description | Example |
+| Field | Need | Description | Example |
 |-|-|-|-|
-| `cmd` | **Required** | Command string (macros have already been expanded here) | ls -la |
-| `cwd` | Optional | Working directory (will be an empty string if not provided) | /home/yourname/github |
-| `mode` | Optional | Running mode | `async`, `terminal`/`term`, or `vim` |
-| `pos` | Optional | Runner name or terminal position | `TAB`, `gnome`, `tmux`, ... |
-| `option` | Optional | Runner option passed by `:AsyncRun -option=xxx ...` | ... |
-| `close` | Optional | Close terminal after job finished | `-close=1` |
-| `post` | Optional | A vim script needs to be executed after finished | `-post=echo\ "done"  ls -la` |
-| `program` | Optional | Command modifier | `-program=grep` |
-| `focus` | Optional | if set to zero, the runner will not get focused | `-focus=0` |
-| `encoding` | Optional | Command encoding | `-encoding=gbk` |
+| cmd | (**required**) | Command string (macros have already been expanded here) | ls -la |
+| cwd | (optional) | Working directory (will be an empty string if not provided) | /home/yourname/github |
+| mode | (optional) | Running mode | `async`, `terminal`/`term`, or `vim` |
+| pos | (optional) | Runner name or terminal position | `TAB`, `gnome`, `tmux`, ... |
+| option | (optional) | Runner option passed by `:AsyncRun -option=xxx ...` | ... |
+| close | (optional) | Close terminal after job finished | `-close=1` |
+| post | (optional) | A vim script needs to be executed after finished | `-post=echo\ "done"  ls -la` |
+| program | (optional) | Command modifier | `-program=grep` |
+| focus | (optional) | if set to zero, the runner will not get focused | `-focus=0` |
+| encoding | (optional) | Command encoding | `-encoding=gbk` |
 
 If `-cwd=xxx` is provided after `:AsyncRun` command, AsyncRun will temporarily change the 
 current working directory to the target position when calling runner function. So, you can
