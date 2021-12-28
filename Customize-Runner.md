@@ -1,4 +1,4 @@
-User-defined runners provide you the possibility to run your command in anyway you want, which could be helpful when you want a command run in a `tmux` split, a new `gnome-terminal` window, or a [floaterm](https://github.com/voldikss/vim-floaterm) window. 
+User-defined runners provide you the possibility to run your command in any way you want, which could be helpful when you want a command run in a `tmux` split, a new `gnome-terminal` window, or a [floaterm](https://github.com/voldikss/vim-floaterm) window. 
 
 ## Create a New Runner
 
