@@ -4,9 +4,7 @@
 :AsyncRun[!] [options] {cmd} ...
 ```
 
-## Options
-
-### General options
+## General Options
 
 | Option | Default Value | Description |
 |:-|:-:|-|
@@ -16,7 +14,7 @@
 | `-program=?` | `unset` | set to `make` to use `&makeprg`, `grep` to use `&grepprt` and `wsl` to execute commands in WSL (windows 10), see [command modifiers](#command-modifier). |
 | `-post=?` | `unset` | vimscript to exec after job finished, spaces **must** be escaped to '\ ' |
 
-### Quickfix special options
+## Quickfix Special Options
 
 | Option | Default Value | Description |
 |:-|:-:|-|
@@ -29,7 +27,7 @@
 | `-once=?` | `unset` | set to `1` to buffer output and flush when job is finished, useful when there are multi-line patterns in your `errorformat` |
 | `-encoding=?` | `unset` | specify command encoding independently (overshadow `g:asyncrun_encs`) |
 
-### Internal terminal special
+## Internal Terminal Options
 
 | Option | Default Value | Description |
 |:-|:-:|-|
