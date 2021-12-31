@@ -43,4 +43,4 @@
 
 | Option | Default Value | Description |
 |:-|:-:|-|
-| `-option=?` | `empty` | arbitrary string can be used to pass additional information to runner, eg. `:AsyncRun -option=xxx ...` |
+| `-option=?` | `empty` | arbitrary string can be used to pass additional information to the user-defined runner, eg. `:AsyncRun -option=xxx ...` |
