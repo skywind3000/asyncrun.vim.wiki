@@ -4,7 +4,7 @@
 :AsyncRun[!] [options] {cmd} ...
 ```
 
-## General Options
+## Common Options
 
 | Option | Default Value | Description |
 |:-|:-:|-|
@@ -38,3 +38,9 @@
 | `-hidden=?` | 0 | set to `1` to setup `bufhidden` to `hide` for internal terminal |
 | `-listed` | 1 | when using `-mode=term`, set to 0 to hide the terminal in the buffer list |
 | `-close` | `unset` | when using `-mode=term`, close the terminal automatically when terminal process is finished |
+
+## Runner Options
+
+| Option | Default Value | Description |
+|:-|:-:|-|
+| `-option=?` | `empty` | arbitrary string can be used to pass additional information to runner, eg. `:AsyncRun -option=xxx ...` |
