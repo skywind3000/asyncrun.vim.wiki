@@ -14,7 +14,7 @@
 | `-program=?` | `unset` | set to `make` to use `&makeprg`, `grep` to use `&grepprt` and `wsl` to execute commands in WSL (windows 10), see [command modifiers](#command-modifier). |
 | `-post=?` | `unset` | vimscript to exec after job finished, spaces **must** be escaped to '\ ' |
 
-## Quickfix Special Options
+## Quickfix Options
 
 | Option | Default Value | Description |
 |:-|:-:|-|
