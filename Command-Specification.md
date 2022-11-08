@@ -83,3 +83,24 @@ But modifiers are not recommended, because it is evaluated before `:AsyncRun` co
 | Option | Default Value | Description |
 |:-|:-:|-|
 | `-option=?` | `empty` | arbitrary string can be used to pass additional information to the user-defined runner, eg. `:AsyncRun -option=xxx ...` |
+
+## Function API
+
+```VimL
+call asyncrun#run('<bang>', opts, command)
+```
+
+arguments:
+
+- `'<bang>'`: either `'!'` or an empty string `''`.
+- opts: a dictionary of options, like `{'post': 'echo 123'}`
+- command: a string of shell command.
+
+examples:
+
+```VimL
+call asyncrun#run('', {}, 'echo "haha"')
+call asyncrun#run('', {'mode':'terminal', 'pos':'TAB'}, 'ls -la')
+```
+
+The function form can be used to construct complex command.
