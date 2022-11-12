@@ -74,7 +74,7 @@ But modifiers are not recommended, because it is evaluated before `:AsyncRun` co
 | `-rows=num` | 0 | When using a horizontal split terminal, this value represents the height of terminal window. |
 | `-cols=num` | 0 | When using a vertical split terminal, this value represents the width of terminal window. |
 | `-focus=?` | 1 | set to `0` to prevent focus changing when `-mode=term` |
-| `-hidden=?` | 0 | set to `1` to init `bufhidden` to `hide` for terminal buffer and set to `0` to init `bufhidden` to `unload` |
+| `-hidden=?` | `unset` | set to `1` to init `bufhidden` to `hide` for terminal buffer and set to `0` to init `bufhidden` to `delete` |
 | `-listed` | 1 | when using `-mode=term`, set to 0 to hide the terminal in the buffer list |
 | `-close` | `unset` | when using `-mode=term`, close the terminal automatically when terminal process is finished |
 
